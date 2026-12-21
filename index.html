@@ -1,0 +1,2711 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#0F172A">
+<meta name="description" content="동행콜밴 · 인천·김포공항 프라이빗 콜밴 예약. 스타리아·카니발·쏠라티 차량으로 공항 픽업/샌딩, 시내·근교 이동, 골프 라운딩, VIP 의전, 웨딩 카, 투어 맞춤 이동. 대표전화 010-2315-6496">
+<title>동행콜밴 · 인천·김포공항 프라이빗 콜밴 예약</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232563EB'/%3E%3Cpath d='M7 21v-6.5c0-2.4 1.5-3.8 3.9-3.8h7.6c1.5 0 2.8.6 3.7 1.7l2.5 3c1.2.3 2.1 1.3 2.1 2.7V21' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='11.2' cy='21' r='2.4' fill='%23fff'/%3E%3Ccircle cx='21.6' cy='21' r='2.4' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+:root{
+  --navy:#0F172A;
+  --navy-2:#16233D;
+  --ink:#0F172A;
+  --text:#1E293B;
+  --muted:#5A6678;
+  --faint:#8492A6;
+  --ground:#F3F5F9;
+  --card:#FFFFFF;
+  --fill:#F1F5F9;
+  --fill-band:#F4F7FB;
+  --line:rgba(15,23,42,.08);
+  --blue:#2563EB;
+  --blue-dark:#1D4ED8;
+  --blue-soft:#EAF1FF;
+  --amber:#D97706;
+  --amber-soft:#FEF3C7;
+  --amber-ink:#92400E;
+  --kakao:#FEE500;
+  --kakao-ink:#191919;
+  --red:#DC2626;
+  --green:#059669;
+  --r-card:20px;
+  --r-md:14px;
+  --r-sm:10px;
+  --shadow-sheet:0 8px 28px rgb(0 0 0 / .18);
+  --topbar-h:58px;
+}
+*,*::before,*::after{box-sizing:border-box;}
+[hidden]{display:none !important;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  background:var(--ground);
+  color:var(--text);
+  font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;
+  font-size:15px;
+  line-height:1.55;
+  font-variant-numeric:tabular-nums;
+  word-break:keep-all;
+  overflow-wrap:break-word;
+  -webkit-tap-highlight-color:transparent;
+  padding-bottom:calc(70px + env(safe-area-inset-bottom));
+  letter-spacing:-.005em;
+}
+h1,h2,h3,h4,p,dl,dd,dt,ul,ol,figure,blockquote{margin:0;}
+ul,ol{padding:0;list-style:none;}
+button,input,select,textarea{font:inherit;color:inherit;}
+a{color:inherit;}
+img,svg{max-width:100%;}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px;}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+.container{width:100%;max-width:1120px;margin:0 auto;padding-inline:clamp(16px,4.2vw,28px);}
+.band-white{background:#fff;}
+.block{padding-block:clamp(44px,7vw,76px);}
+
+/* Icons & SVG */
+.ic{width:20px;height:20px;flex:0 0 auto;display:inline-block;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
+.ic-sm{width:16px;height:16px;}
+.ic-lg{width:26px;height:26px;}
+.ic-star{fill:#F59E0B;stroke:none;}
+.vphoto{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#EEF2F6;}
+
+/* Buttons */
+.btn{
+  appearance:none;-webkit-appearance:none;border:0;cursor:pointer;font:inherit;font-weight:700;font-size:15px;
+  height:52px;padding:0 20px;border-radius:var(--r-md);display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  text-decoration:none;white-space:nowrap;letter-spacing:-.01em;
+  transition:transform .12s ease-out,background .15s,color .15s,opacity .15s;
+  -webkit-tap-highlight-color:transparent;
+}
+.btn .ic{width:19px;height:19px;}
+.btn:active{transform:scale(.97);}
+.btn-block{display:flex;width:100%;}
+.btn-blue{background:var(--blue);color:#fff;}
+.btn-navy{background:var(--navy);color:#fff;}
+.btn-kakao{background:var(--kakao);color:var(--kakao-ink);}
+.btn-soft{background:var(--fill);color:var(--navy);}
+.btn-ghost-white{background:rgba(255,255,255,.08);color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.24);}
+.btn-sm{height:44px;font-size:14px;padding:0 14px;border-radius:12px;}
+
+/* ---------- Top bar ---------- */
+.topbar{
+  position:sticky;top:0;z-index:70;
+  background:rgba(255,255,255,.94);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+  padding-top:env(safe-area-inset-top);
+}
+.topbar-in{max-width:1120px;margin:0 auto;height:var(--topbar-h);padding:0 clamp(12px,3.5vw,24px);display:flex;align-items:center;gap:8px;}
+.brand{appearance:none;-webkit-appearance:none;display:inline-flex;align-items:center;gap:8px;border:0;background:none;padding:0 2px;height:44px;cursor:pointer;color:var(--navy);font-weight:800;font-size:17px;letter-spacing:-.03em;flex:0 0 auto;}
+.brand-mark{width:30px;height:30px;display:block;flex:0 0 auto;}
+.view-switch{display:flex;align-items:center;margin:0 auto;background:var(--fill);border-radius:999px;padding:3px;gap:2px;}
+.seg{
+  appearance:none;-webkit-appearance:none;border:0;background:transparent;font-size:13.5px;font-weight:700;color:var(--muted);
+  height:36px;padding:0 12px;border-radius:999px;cursor:pointer;white-space:nowrap;
+  transition:background .15s,color .15s,box-shadow .15s,transform .12s;-webkit-tap-highlight-color:transparent;
+}
+.seg.is-active{background:#fff;color:var(--navy);box-shadow:0 1px 4px rgba(15,23,42,.14);}
+.seg:active{transform:scale(.97);}
+.phone-quick{
+  margin-left:0;height:40px;min-width:40px;padding:0 12px;border-radius:999px;background:var(--blue);color:#fff;
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;font-size:13.5px;font-weight:800;text-decoration:none;
+  white-space:nowrap;flex:0 0 auto;letter-spacing:-.01em;transition:transform .12s;
+}
+.phone-quick .ic{width:17px;height:17px;}
+.phone-quick:active{transform:scale(.96);}
+@media (max-width:600px){
+  .phone-label{display:none;}
+  .phone-quick{padding:0;width:40px;}
+}
+@media (max-width:380px){
+  .brand{font-size:16px;gap:6px;}
+  .brand-mark{width:28px;height:28px;}
+  .seg{padding:0 9px;font-size:13px;}
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(820px 420px at 88% -12%, rgba(37,99,235,.5), transparent 62%),
+    radial-gradient(560px 320px at -8% 112%, rgba(217,119,6,.2), transparent 62%),
+    linear-gradient(180deg,#0B1222 0%,#0F172A 58%,#121E38 100%);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:56px 56px;
+  -webkit-mask-image:radial-gradient(ellipse 80% 70% at 50% 30%,#000 20%,transparent 78%);
+  mask-image:radial-gradient(ellipse 80% 70% at 50% 30%,#000 20%,transparent 78%);
+}
+.hero-in{position:relative;display:grid;gap:30px;padding-block:clamp(38px,6.5vw,74px);align-items:center;}
+@media (min-width:980px){.hero-in{grid-template-columns:1.06fr .94fr;gap:46px;}}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px rgba(255,255,255,.16);font-size:12.5px;font-weight:700;color:#DBEAFE;letter-spacing:-.01em;}
+.hero-badge .ic{width:15px;height:15px;color:#93C5FD;}
+.hero h1{font-size:clamp(30px,6.2vw,52px);line-height:1.17;letter-spacing:-.035em;font-weight:800;margin:18px 0 16px;text-wrap:balance;}
+.hero h1 .accent{color:#93C5FD;}
+.hero-sub{color:#C7D2E3;font-size:clamp(15px,2.1vw,17px);line-height:1.68;max-width:560px;margin:0 0 26px;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px;}
+.hero-cta .btn{height:54px;}
+@media (max-width:560px){
+  .hero-cta .btn{width:100%;}
+}
+.hero-points{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;font-size:13.5px;color:#CBD5E1;font-weight:500;}
+.hero-points li{display:inline-flex;align-items:center;gap:6px;}
+.hero-points .ic{width:16px;height:16px;color:#60A5FA;}
+
+.hero-visual{
+  position:relative;border-radius:24px;padding:18px;
+  background:linear-gradient(158deg,rgba(255,255,255,.11),rgba(255,255,255,.03));
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.13);
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+}
+.hv-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:16px;}
+.hv-code{font-size:12.5px;font-weight:800;letter-spacing:.06em;color:#BFDBFE;background:rgba(147,197,253,.14);padding:4px 9px;border-radius:999px;}
+.hv-live{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:#CBD5E1;font-weight:600;}
+.hv-live i{width:7px;height:7px;border-radius:50%;background:#34D399;box-shadow:0 0 0 3px rgba(52,211,153,.22);display:block;}
+.hv-node{display:flex;align-items:center;gap:11px;}
+.hv-dot{width:12px;height:12px;border-radius:50%;background:#60A5FA;box-shadow:0 0 0 4px rgba(96,165,250,.22);flex:0 0 auto;margin:0 5px;}
+.hv-dot.alt{background:#FBBF24;box-shadow:0 0 0 4px rgba(251,191,36,.2);}
+.hv-node b{display:block;font-size:14.5px;font-weight:700;color:#fff;}
+.hv-node span{display:block;font-size:12px;color:#94A3B8;margin-top:1px;}
+.hv-arc{display:block;width:100%;height:52px;margin:-2px 0 -2px 10px;}
+.hv-van{--art-bg:transparent;margin:12px -4px 2px;}
+.hv-van img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;border-radius:16px;background:#0B1220;box-shadow:0 14px 24px rgba(0,0,0,.4);}
+.hv-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;}
+.hv-chips span{font-size:12px;font-weight:600;color:#DBEAFE;background:rgba(255,255,255,.08);padding:5px 10px;border-radius:999px;}
+
+/* ---------- Section heads ---------- */
+.sec-head{max-width:660px;margin-bottom:clamp(22px,3.5vw,32px);}
+.sec-head h2{font-size:clamp(23px,4.4vw,33px);line-height:1.26;letter-spacing:-.03em;font-weight:800;color:var(--navy);margin:0 0 10px;text-wrap:balance;}
+.sec-head p{color:var(--muted);font-size:15px;line-height:1.65;}
+
+/* ---------- Services ---------- */
+.service-grid{display:grid;gap:14px;}
+@media (min-width:600px){.service-grid{grid-template-columns:repeat(2,1fr);}}
+@media (min-width:960px){.service-grid{grid-template-columns:repeat(3,1fr);}}
+.service-card{background:var(--card);border-radius:var(--r-card);padding:22px;display:flex;flex-direction:column;gap:8px;}
+.service-card .ic{width:26px;height:26px;color:var(--blue);margin-bottom:4px;}
+.service-card h3{font-size:17px;font-weight:800;color:var(--navy);letter-spacing:-.02em;}
+.service-card p{font-size:13.5px;line-height:1.65;color:var(--muted);}
+
+/* ---------- Vehicles ---------- */
+.vehicle-grid{display:grid;gap:16px;}
+@media (min-width:840px){.vehicle-grid{grid-template-columns:repeat(3,1fr);}}
+.vehicle-card{--art-bg:#EEF2F6;background:var(--fill-band);border-radius:var(--r-card);overflow:hidden;display:flex;flex-direction:column;}
+.vehicle-art{position:relative;background:var(--art-bg);overflow:hidden;}
+.vehicle-tag{position:absolute;z-index:1;top:8px;left:8px;font-size:11px;font-weight:700;line-height:1.5;color:var(--blue-dark);background:#fff;padding:3px 8px;border-radius:999px;box-shadow:0 2px 10px rgba(15,23,42,.22);}
+.vehicle-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:12px;flex:1;}
+.vehicle-head{display:flex;align-items:center;justify-content:space-between;gap:8px;}
+.vehicle-head h3{font-size:20px;font-weight:800;color:var(--navy);letter-spacing:-.02em;}
+.vehicle-seat{font-size:12px;font-weight:700;color:var(--blue-dark);background:var(--blue-soft);padding:4px 9px;border-radius:999px;white-space:nowrap;}
+.vehicle-desc{font-size:13.5px;color:var(--muted);line-height:1.65;}
+.spec{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+.spec > div{background:#fff;border-radius:12px;padding:9px 11px;}
+.spec dt{font-size:11.5px;color:var(--muted);}
+.spec dd{font-size:13.5px;font-weight:700;color:var(--navy);margin-top:2px;}
+.tag-row{display:flex;flex-wrap:wrap;gap:6px;}
+.tag{font-size:12px;font-weight:600;color:var(--navy);background:#E8EEF8;padding:4px 9px;border-radius:999px;}
+.vehicle-body .btn{margin-top:auto;}
+
+/* ---------- Pricing ---------- */
+.price-grid{display:grid;gap:14px;}
+@media (min-width:860px){.price-grid{grid-template-columns:repeat(3,1fr);}}
+.price-card{background:var(--card);border-radius:var(--r-card);padding:22px;display:flex;flex-direction:column;gap:12px;}
+.price-card.is-feature{background:linear-gradient(180deg,#14213C,#0F172A);color:#fff;}
+.price-head{display:flex;align-items:center;justify-content:space-between;gap:8px;}
+.price-head h3{font-size:18px;font-weight:800;letter-spacing:-.02em;color:var(--navy);}
+.is-feature .price-head h3{color:#fff;}
+.price-tag{font-size:11.5px;font-weight:700;padding:4px 9px;border-radius:999px;background:var(--amber-soft);color:var(--amber-ink);white-space:nowrap;}
+.price-main{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;}
+.price-main strong{font-size:26px;font-weight:800;letter-spacing:-.03em;color:var(--navy);line-height:1.2;}
+.is-feature .price-main strong{color:#fff;}
+.price-main span{font-size:12.5px;color:var(--muted);}
+.is-feature .price-main span{color:rgba(255,255,255,.6);}
+.price-card p{font-size:13.5px;color:var(--muted);line-height:1.65;}
+.is-feature p{color:#C7D2E3;}
+.check-list{display:flex;flex-direction:column;gap:7px;}
+.check-list li{display:flex;gap:8px;align-items:flex-start;font-size:13.5px;color:var(--text);line-height:1.5;}
+.check-list .ic{width:16px;height:16px;margin-top:2px;color:var(--blue);}
+.is-feature .check-list li{color:#DCE4F0;}
+.is-feature .check-list .ic{color:#93C5FD;}
+.price-card .btn{margin-top:auto;}
+.is-feature .btn-soft{background:#fff;color:var(--navy);}
+.price-note{display:flex;gap:8px;align-items:flex-start;margin-top:18px;font-size:13px;color:var(--muted);line-height:1.65;}
+.price-note .ic{width:18px;height:18px;color:var(--blue);margin-top:1px;}
+
+/* ---------- Fare table (정찰제 요금표) ---------- */
+.fare-board{margin-top:22px;background:var(--card);border-radius:var(--r-card);padding:clamp(14px,3.2vw,26px);min-width:0;}
+.fare-board-head{display:grid;gap:12px;padding-bottom:16px;border-bottom:1px solid var(--line);}
+@media (min-width:900px){.fare-board-head{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:24px;align-items:end;}}
+.fare-board-head h3{font-size:clamp(19px,3.4vw,24px);font-weight:800;letter-spacing:-.03em;color:var(--navy);line-height:1.3;text-wrap:balance;}
+.fare-board-sub{font-size:13.5px;color:var(--muted);line-height:1.65;margin-top:6px;}
+.fare-board-sub b{color:var(--navy);font-weight:700;}
+.fare-alerts{display:grid;gap:6px;}
+.fare-alerts li{font-size:12.5px;line-height:1.5;color:var(--text);background:var(--fill-band);border:1px solid var(--line);border-radius:10px;padding:8px 12px;}
+.fare-tabs-shell{min-width:0;margin-top:16px;}
+.fare-tabs{display:flex;gap:4px;overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none;-ms-overflow-style:none;padding:4px;border-radius:14px;background:var(--fill);}
+.fare-tabs::-webkit-scrollbar{display:none;}
+.fare-tab{appearance:none;-webkit-appearance:none;flex:1 0 auto;min-width:126px;min-height:56px;border:0;border-radius:10px;background:transparent;padding:8px 14px;text-align:left;cursor:pointer;display:flex;flex-direction:column;justify-content:center;gap:1px;color:var(--muted);transition:background .15s,color .15s,box-shadow .15s,transform .12s;-webkit-tap-highlight-color:transparent;}
+.fare-tab b{font-size:14.5px;font-weight:800;letter-spacing:-.02em;color:inherit;}
+.fare-tab small{font-size:11px;font-weight:600;opacity:.85;white-space:nowrap;}
+.fare-tab.is-active{background:var(--blue);color:#fff;box-shadow:0 4px 12px rgba(37,99,235,.28);}
+.fare-tab:active{transform:scale(.98);}
+@media (min-width:760px){
+  .fare-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;overflow:visible;}
+  .fare-tab{min-width:0;min-height:64px;}
+  .fare-tab b{font-size:16px;}
+  .fare-tab small{font-size:12px;}
+}
+.fare-search{margin-top:14px;}
+.fare-search label{display:block;font-size:13px;font-weight:700;color:var(--navy);margin-bottom:6px;}
+.fare-search-in{position:relative;}
+.fare-search-in .ic{position:absolute;left:13px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--faint);pointer-events:none;}
+.fare-search input{display:block;width:100%;height:48px;border:0;border-radius:12px;background:var(--fill);padding:0 14px 0 40px;font-size:15px;color:var(--navy);box-shadow:inset 0 0 0 1.5px transparent;outline:none;transition:box-shadow .15s,background .15s;-webkit-appearance:none;appearance:none;}
+.fare-search input::placeholder{color:var(--faint);font-weight:400;}
+.fare-search input:focus{background:#fff;box-shadow:inset 0 0 0 2px var(--blue);}
+.fare-search input::-webkit-search-cancel-button{cursor:pointer;}
+.fare-status{margin-top:10px;font-size:12.5px;font-weight:600;color:var(--blue-dark);line-height:1.5;}
+.fare-table-box{margin-top:12px;border-radius:16px;border:1px solid var(--line);overflow:hidden;background:var(--fill-band);min-width:0;}
+.fare-thead,.fare-row{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1.02fr) minmax(0,1.12fr) 44px;align-items:center;column-gap:4px;padding-inline:12px;}
+.fare-thead{background:var(--navy);min-height:42px;padding-block:9px;}
+.fare-thead span{font-size:11.5px;font-weight:700;color:#BFDBFE;letter-spacing:.02em;}
+.fare-thead span:last-child{text-align:center;}
+.fare-tbody{background:#fff;}
+.fare-row{border-top:1px solid var(--line);min-height:52px;padding-block:4px;}
+.fare-tbody > .fare-row:first-child,.fare-tbody > .fare-group:first-child .fare-group-btn,#fare-search-results > .fare-row:first-child{border-top:0;}
+.fare-name{min-width:0;font-size:13px;font-weight:700;color:var(--navy);line-height:1.42;padding:6px 0;}
+.fare-name b{font-weight:800;}
+.fare-en{display:inline;font-size:10.5px;font-weight:500;color:var(--muted);letter-spacing:0;}
+.fare-price{appearance:none;-webkit-appearance:none;border:0;background:transparent;font:inherit;font-size:12.5px;font-weight:800;color:var(--navy);letter-spacing:-.01em;text-align:left;padding:0 2px;min-height:44px;min-width:0;border-radius:8px;cursor:pointer;display:inline-flex;align-items:center;font-variant-numeric:tabular-nums;white-space:nowrap;transition:background .15s,color .15s;-webkit-tap-highlight-color:transparent;}
+.fare-price.is-zero{color:var(--muted);font-weight:700;}
+.fare-price:active{background:var(--blue-soft);color:var(--blue-dark);}
+.fare-book{appearance:none;-webkit-appearance:none;border:0;background:var(--blue);color:#fff;height:44px;min-width:44px;padding:0;border-radius:10px;font-size:12px;font-weight:800;cursor:pointer;transition:transform .12s,background .15s;-webkit-tap-highlight-color:transparent;}
+.fare-book:active{transform:scale(.94);background:var(--blue-dark);}
+@media (min-width:600px){
+  .fare-name{font-size:14.5px;}
+  .fare-en{font-size:11.5px;}
+  .fare-price{font-size:14px;}
+  .fare-row{min-height:56px;}
+}
+@media (max-width:420px){
+  .fare-thead,.fare-row{padding-inline:10px;}
+  .fare-price{font-size:12px;padding:0 1px;}
+  .fare-book{font-size:11.5px;}
+}
+@media (max-width:359px){
+  .fare-thead,.fare-row{padding-inline:8px;column-gap:2px;grid-template-columns:minmax(0,1.2fr) minmax(0,1.02fr) minmax(0,1.12fr) 44px;}
+  .fare-name{font-size:12px;}
+  .fare-price{font-size:11px;}
+  .fare-en{font-size:9.5px;}
+  .fare-book{font-size:11px;}
+}
+.fare-group-hint{display:block;font-size:10.5px;font-weight:700;color:var(--blue);margin-top:2px;}
+.fare-group-btn{appearance:none;-webkit-appearance:none;border:0;border-top:1px solid var(--line);background:var(--fill-band);width:100%;text-align:left;cursor:pointer;font:inherit;color:inherit;border-radius:0;-webkit-tap-highlight-color:transparent;}
+.fare-group-btn:active{background:var(--blue-soft);}
+.fare-group-btn .fare-dash{font-size:12.5px;font-weight:700;color:var(--faint);}
+.fare-group-caret{width:44px;height:44px;display:grid;place-items:center;color:var(--blue);}
+.fare-group-caret .ic{width:18px;height:18px;transition:transform .2s;}
+.fare-group-btn[aria-expanded="true"] .fare-group-caret .ic{transform:rotate(180deg);}
+.fare-sub{background:#fff;}
+.fare-sub .fare-row{background:#fff;}
+.fare-sub .fare-name{padding-left:10px;}
+.fare-sub .fare-name::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:#B8C4D6;margin-right:6px;vertical-align:middle;}
+.fare-other{padding:20px 16px;background:#fff;display:flex;flex-direction:column;gap:14px;align-items:flex-start;}
+.fare-other p{font-size:13.5px;color:var(--text);line-height:1.65;}
+.fare-other-actions,.fare-empty-actions{display:flex;flex-wrap:wrap;gap:8px;}
+.fare-empty{padding:22px 16px;display:flex;flex-direction:column;gap:12px;align-items:flex-start;background:#fff;}
+.fare-empty p{font-size:13.5px;color:var(--text);line-height:1.65;}
+.fare-notes{margin-top:16px;background:var(--fill-band);border-radius:16px;padding:16px;}
+.fare-notes h4{display:flex;align-items:center;gap:6px;font-size:14.5px;font-weight:800;color:var(--navy);margin-bottom:10px;}
+.fare-notes h4 .ic{width:18px;height:18px;color:var(--blue);}
+.fare-notes ul{display:flex;flex-direction:column;gap:6px;}
+.fare-notes li{position:relative;padding-left:11px;font-size:12.5px;line-height:1.65;color:var(--text);}
+.fare-notes li::before{content:"";position:absolute;left:0;top:8px;width:4px;height:4px;border-radius:50%;background:var(--blue);}
+.fare-notes li b{color:var(--navy);font-weight:700;}
+.fare-notes-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;}
+.fare-extra{display:grid;gap:10px;margin-top:14px;}
+@media (min-width:640px){.fare-extra{grid-template-columns:repeat(2,minmax(0,1fr));}}
+.fare-extra-card{background:var(--fill-band);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:8px;min-width:0;}
+.fare-extra-card h4{font-size:15px;font-weight:800;color:var(--navy);letter-spacing:-.02em;}
+.fare-extra-card h4 span{font-size:11.5px;font-weight:700;color:var(--blue-dark);background:var(--blue-soft);padding:3px 8px;border-radius:999px;margin-left:4px;vertical-align:2px;white-space:nowrap;}
+.fare-extra-card p{font-size:13px;color:var(--muted);line-height:1.62;}
+.fare-extra-card p b{color:var(--navy);font-weight:700;}
+.fare-extra-card .btn{margin-top:auto;}
+.fare-guide{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);}
+.fare-guide h3{font-size:17px;font-weight:800;color:var(--navy);letter-spacing:-.02em;margin-bottom:8px;}
+.fare-guide p{font-size:13px;color:var(--muted);line-height:1.7;}
+.fare-guide p + p{margin-top:4px;}
+.fare-guide-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;}
+
+/* ---------- Reviews ---------- */
+.review-grid{display:grid;gap:14px;}
+@media (min-width:820px){.review-grid{grid-template-columns:repeat(3,1fr);}}
+.review-card{background:var(--fill-band);border-radius:var(--r-card);padding:20px;display:flex;flex-direction:column;gap:12px;}
+.stars{display:flex;gap:2px;}
+.stars .ic{width:16px;height:16px;}
+.review-card blockquote{font-size:14px;line-height:1.72;color:var(--text);}
+.review-meta{display:flex;align-items:center;gap:10px;margin-top:auto;}
+.review-avatar{width:34px;height:34px;border-radius:50%;background:var(--blue-soft);color:var(--blue-dark);font-weight:800;font-size:13px;display:grid;place-items:center;flex:0 0 auto;}
+.review-meta b{display:block;font-size:13.5px;color:var(--navy);}
+.review-meta span{display:block;font-size:12px;color:var(--muted);}
+.sample-note{font-size:12px;color:var(--muted);margin-top:14px;}
+
+/* ---------- Routes ---------- */
+.route-grid{display:grid;gap:12px;}
+@media (min-width:640px){.route-grid{grid-template-columns:repeat(2,1fr);}}
+@media (min-width:980px){.route-grid{grid-template-columns:repeat(3,1fr);}}
+.route-card{background:var(--card);border-radius:16px;padding:16px 16px 10px;display:flex;flex-direction:column;gap:8px;}
+.route-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;}
+.route-top h3{font-size:15.5px;font-weight:800;color:var(--navy);letter-spacing:-.015em;line-height:1.42;}
+.route-time{flex:0 0 auto;display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:700;color:var(--blue-dark);background:var(--blue-soft);padding:4px 8px;border-radius:999px;white-space:nowrap;}
+.route-time .ic{width:13px;height:13px;}
+.route-tags{display:flex;gap:6px;flex-wrap:wrap;}
+.route-tags span{font-size:11.5px;color:var(--muted);background:var(--fill);padding:3px 8px;border-radius:999px;}
+.route-go{appearance:none;-webkit-appearance:none;border:0;background:none;color:var(--blue);font-size:13.5px;font-weight:700;display:inline-flex;align-items:center;gap:4px;cursor:pointer;min-height:44px;padding:0 4px 0 0;margin-top:2px;align-self:flex-start;}
+.route-go .ic{width:16px;height:16px;transition:transform .15s;}
+.route-go:active .ic{transform:translateX(3px);}
+.route-note{font-size:12.5px;color:var(--muted);margin-top:14px;}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:flex;flex-direction:column;gap:10px;max-width:840px;}
+.faq-item{background:var(--fill-band);border-radius:16px;overflow:hidden;}
+.faq-q{
+  appearance:none;-webkit-appearance:none;width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;
+  text-align:left;background:none;border:0;padding:15px 16px;min-height:56px;font-size:15px;font-weight:700;color:var(--navy);
+  cursor:pointer;letter-spacing:-.015em;line-height:1.45;
+}
+.faq-q .faq-ic{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:#fff;display:grid;place-items:center;color:var(--blue);transition:transform .2s,background .15s,color .15s;}
+.faq-q .faq-ic .ic{width:16px;height:16px;}
+.faq-item.is-open .faq-ic{background:var(--blue);color:#fff;transform:rotate(180deg);}
+.faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .25s ease-out;}
+.faq-a > div{overflow:hidden;min-height:0;}
+.faq-a p{padding:0 16px 18px;font-size:14px;line-height:1.78;color:var(--muted);}
+.faq-item.is-open .faq-a{grid-template-rows:1fr;}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#0B1222;color:#CBD5E1;padding:44px 0 calc(30px + env(safe-area-inset-bottom));}
+.footer-grid{display:grid;gap:26px;}
+@media (min-width:760px){.footer-grid{grid-template-columns:1.4fr 1fr 1.2fr;gap:32px;}}
+.footer-brand{display:flex;flex-direction:column;align-items:flex-start;gap:10px;}
+.footer-brand .brand-row{display:flex;align-items:center;gap:9px;color:#fff;font-weight:800;font-size:18px;letter-spacing:-.02em;}
+.footer-brand p{font-size:13.5px;color:#94A3B8;line-height:1.7;max-width:330px;}
+.footer-col h4{font-size:13px;color:#E2E8F0;font-weight:700;margin-bottom:8px;}
+.footer-col > a:not(.btn),.footer-col > button:not(.btn){appearance:none;-webkit-appearance:none;display:flex;align-items:center;gap:7px;min-height:42px;color:#CBD5E1;text-decoration:none;font-size:14px;background:none;border:0;padding:0;cursor:pointer;text-align:left;}
+.footer-col > a:not(.btn):active,.footer-col > button:not(.btn):active{opacity:.7;}
+.footer-col .btn{margin-top:2px;}
+.footer-kakao-backup{display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px;margin:8px 0 0;padding:8px 10px;max-width:280px;border-radius:10px;background:rgba(255,255,255,.07);color:#CBD5E1;}
+.footer-kakao-label{font-size:11.5px;font-weight:600;color:#94A3B8;}
+.footer-kakao-value{font-size:14px;font-weight:800;letter-spacing:.01em;line-height:1.2;color:#fff;user-select:text;-webkit-user-select:text;}
+.footer-kakao-copy{appearance:none;-webkit-appearance:none;margin-left:auto;display:inline-flex;align-items:center;justify-content:center;gap:4px;min-height:44px;padding:0 12px;border:0;border-radius:999px;background:rgba(255,255,255,.14);color:#fff;font-size:12px;font-weight:800;cursor:pointer;white-space:nowrap;-webkit-tap-highlight-color:transparent;transition:transform .12s;}
+.footer-kakao-copy .ic{width:14px;height:14px;}
+.footer-kakao-copy:active{transform:scale(.96);}
+.footer-phone{font-size:20px !important;font-weight:800;color:#fff !important;letter-spacing:-.01em;margin-bottom:6px;}
+.footer-phone .ic{width:20px;height:20px;color:#93C5FD;}
+.footer-bottom{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:#7C8BA1;line-height:1.6;}
+
+/* ---------- Booking view ---------- */
+.booking-intro{padding-top:clamp(22px,4vw,38px);padding-bottom:16px;}
+.booking-intro h1{font-size:clamp(24px,4.8vw,34px);font-weight:800;letter-spacing:-.03em;color:var(--navy);margin-bottom:8px;}
+.booking-intro p{color:var(--muted);font-size:14.5px;line-height:1.68;max-width:680px;}
+.booking-intro b{color:var(--navy);}
+.booking-grid{display:grid;gap:18px;padding-bottom:48px;}
+.booking-main{min-width:0;display:flex;flex-direction:column;gap:12px;}
+.booking-side{display:none;}
+@media (min-width:980px){
+  .booking-grid{grid-template-columns:minmax(0,1fr) 356px;align-items:start;gap:28px;}
+  .booking-side{display:block;position:sticky;top:calc(var(--topbar-h) + env(safe-area-inset-top) + 18px);}
+  .summary-mobile{display:none !important;}
+}
+
+/* Stepper */
+.stepper{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:2px 2px 0;}
+.stepper li{position:relative;min-width:0;}
+.stepper li:not(:last-child)::after{content:"";position:absolute;top:14px;left:calc(50% + 19px);right:calc(-50% + 19px);height:2px;background:#D9E1EC;border-radius:2px;}
+.stepper li.is-done:not(:last-child)::after{background:var(--blue);}
+.step-btn{appearance:none;-webkit-appearance:none;width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;background:none;border:0;padding:0 2px 2px;min-height:48px;cursor:pointer;color:var(--muted);-webkit-tap-highlight-color:transparent;}
+.step-dot{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:#fff;box-shadow:inset 0 0 0 2px #D5DCE7;color:#7B8AA0;font-size:13px;font-weight:800;position:relative;z-index:1;transition:background .15s,box-shadow .15s,color .15s,transform .12s;}
+.step-check{display:none;width:15px;height:15px;color:#fff;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;}
+.step-btn:active .step-dot{transform:scale(.93);}
+.step-btn.is-current .step-dot{background:var(--blue);box-shadow:none;color:#fff;}
+.step-btn.is-current .step-name{color:var(--navy);font-weight:800;}
+.step-btn.is-done .step-dot{background:var(--navy);box-shadow:none;}
+.step-btn.is-done .step-num{display:none;}
+.step-btn.is-done .step-check{display:block;}
+.step-name{font-size:clamp(11px,2.8vw,13px);font-weight:600;letter-spacing:-.015em;white-space:nowrap;}
+
+/* Form card */
+.form-card{background:var(--card);border-radius:var(--r-card);padding:clamp(18px,4vw,28px);scroll-margin-top:calc(var(--topbar-h) + env(safe-area-inset-top) + 16px);}
+.step-panel{border:0;margin:0;padding:0;min-width:0;}
+.step-head{margin-bottom:20px;}
+.step-head h2{font-size:21px;font-weight:800;letter-spacing:-.025em;color:var(--navy);margin-bottom:4px;}
+.step-head p{font-size:13.5px;color:var(--muted);line-height:1.6;}
+.step-fields{display:flex;flex-direction:column;gap:18px;}
+.field-grid{display:grid;gap:14px;}
+.field-grid.two{grid-template-columns:1fr 1fr;}
+.field{min-width:0;}
+.field label,.field .field-label{display:flex;align-items:center;gap:4px;font-size:14px;font-weight:700;color:var(--navy);margin-bottom:8px;}
+.field label em,.field .field-label em{font-style:normal;color:var(--blue);font-weight:800;}
+.field label small,.field .field-label small{font-weight:500;color:var(--muted);font-size:12.5px;}
+.field input[type="text"],
+.field input[type="tel"],
+.field input[type="date"],
+.field input[type="time"],
+.field textarea{
+  display:block;width:100%;height:52px;padding:0 14px;border:0;border-radius:var(--r-md);
+  background:var(--fill);color:var(--navy);font-size:16px;line-height:1.4;outline:none;
+  box-shadow:inset 0 0 0 1.5px transparent;transition:box-shadow .15s,background .15s;min-width:0;
+}
+.field input[type="date"],.field input[type="time"]{padding-right:8px;}
+.field input[type="date"]::-webkit-calendar-picker-indicator,
+.field input[type="time"]::-webkit-calendar-picker-indicator{opacity:.55;cursor:pointer;}
+.field textarea{height:auto;min-height:96px;padding:12px 14px;line-height:1.6;resize:vertical;}
+.field input::placeholder,.field textarea::placeholder{color:var(--faint);font-size:15px;font-weight:400;}
+.field input:focus,.field textarea:focus{background:#fff;box-shadow:inset 0 0 0 2px var(--blue);}
+.field input:focus-visible,.field textarea:focus-visible{outline:none;}
+.field.has-error input,.field.has-error textarea{box-shadow:inset 0 0 0 2px var(--red);background:#FEF4F4;}
+.field.has-error .choice-in,.field.has-error .vpick-in{box-shadow:inset 0 0 0 2px var(--red);}
+.field-err{font-size:13px;font-weight:600;color:var(--red);margin-top:7px;line-height:1.45;}
+.field-hint{font-size:12.5px;color:var(--muted);margin-top:8px;line-height:1.55;}
+.field-hint.is-warn{color:var(--red);font-weight:600;}
+.input-icon{position:relative;}
+.input-icon .ic{position:absolute;left:13px;top:50%;transform:translateY(-50%);width:19px;height:19px;color:var(--faint);pointer-events:none;}
+.input-icon input{padding-left:40px !important;}
+
+/* Choice cards (service) */
+.choice-grid{display:grid;grid-template-columns:1fr;gap:10px;}
+@media (min-width:540px){.choice-grid{grid-template-columns:1fr 1fr;}}
+.choice{position:relative;display:block;cursor:pointer;}
+.choice input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none;}
+.choice-in{display:flex;align-items:center;gap:12px;min-height:66px;padding:12px 30px 12px 14px;border-radius:var(--r-md);background:var(--fill);position:relative;transition:background .15s,box-shadow .15s,transform .12s;}
+.choice:active .choice-in{transform:scale(.985);}
+.choice-ic{flex:0 0 auto;width:24px;height:24px;color:var(--blue);fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
+.choice-tx{min-width:0;display:flex;flex-direction:column;gap:1px;}
+.choice-tx b{font-size:14.5px;font-weight:700;color:var(--navy);line-height:1.4;}
+.choice-tx small{font-size:12.5px;color:var(--muted);line-height:1.45;}
+.choice input:checked + .choice-in{background:var(--blue-soft);box-shadow:inset 0 0 0 2px var(--blue);}
+.choice input:focus-visible + .choice-in{outline:2px solid var(--blue);outline-offset:2px;}
+.choice-check{position:absolute;top:8px;right:8px;width:18px;height:18px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;opacity:0;transform:scale(.6);transition:opacity .15s,transform .15s;}
+.choice-check .ic{width:11px;height:11px;stroke-width:2.6;}
+.choice input:checked + .choice-in .choice-check{opacity:1;transform:scale(1);}
+
+/* Route fields */
+.route-fields{display:flex;flex-direction:column;gap:6px;}
+.swap-btn{appearance:none;-webkit-appearance:none;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--blue);display:grid;place-items:center;cursor:pointer;justify-self:center;margin:-2px 0;box-shadow:inset 0 0 0 1.5px #D5DCE7;transition:transform .15s,background .15s;flex:0 0 auto;}
+.swap-btn .ic{width:20px;height:20px;transform:rotate(90deg);}
+.swap-btn:active{transform:scale(.92);background:var(--blue-soft);}
+@media (min-width:720px){
+  .route-fields{display:grid;grid-template-columns:minmax(0,1fr) 44px minmax(0,1fr);gap:8px;align-items:start;}
+  .swap-btn{margin:29px 0 0;}
+  .swap-btn .ic{transform:none;}
+}
+
+/* Vehicle pick */
+.vehicle-pick{display:grid;grid-template-columns:1fr;gap:10px;}
+@media (min-width:560px){.vehicle-pick{grid-template-columns:repeat(3,minmax(0,1fr));}}
+.vpick{position:relative;display:block;cursor:pointer;min-width:0;}
+.vpick input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none;}
+.vpick-in{--art-bg:#EEF2F6;display:flex;flex-direction:row;align-items:center;border-radius:16px;background:var(--fill);overflow:hidden;position:relative;box-shadow:inset 0 0 0 1.5px transparent;transition:box-shadow .15s,background .15s,transform .12s;}
+.vpick:active .vpick-in{transform:scale(.98);}
+.vpick-art{width:100px;flex:0 0 auto;height:auto;aspect-ratio:16/9;object-fit:contain;display:block;background:var(--art-bg);}
+.vpick-info{padding:10px 30px 10px 12px;display:flex;flex-direction:column;gap:2px;min-width:0;}
+.vpick-info b{font-size:15px;font-weight:800;color:var(--navy);letter-spacing:-.01em;}
+.vpick-info small{font-size:12px;color:var(--muted);line-height:1.45;}
+.vpick input:checked + .vpick-in{background:var(--blue-soft);box-shadow:inset 0 0 0 2px var(--blue);}
+.vpick input:focus-visible + .vpick-in{outline:2px solid var(--blue);outline-offset:2px;}
+.vpick-check{position:absolute;top:8px;right:8px;width:20px;height:20px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;opacity:0;transform:scale(.6);transition:opacity .15s,transform .15s;}
+.vpick-check .ic{width:12px;height:12px;stroke-width:2.6;}
+.vpick input:checked + .vpick-in .vpick-check{opacity:1;transform:scale(1);}
+@media (min-width:560px){
+  .vpick-in{flex-direction:column;align-items:stretch;}
+  .vpick-art{width:100%;}
+  .vpick-info{padding:10px 12px 12px;}
+}
+
+/* Counters */
+.counter-grid{display:grid;grid-template-columns:1fr;gap:12px;}
+@media (min-width:560px){.counter-grid{grid-template-columns:1fr 1fr;}}
+.counter-box{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 10px 10px 14px;background:var(--fill);border-radius:var(--r-md);min-height:66px;}
+.counter-grid .counter-box.wide{grid-column:1 / -1;}
+.counter-label{display:flex;flex-direction:column;min-width:0;}
+.counter-label b{font-size:14.5px;font-weight:700;color:var(--navy);}
+.counter-label small{font-size:12px;color:var(--muted);}
+.counter{display:flex;align-items:center;gap:2px;flex:0 0 auto;}
+.cnt-btn{appearance:none;-webkit-appearance:none;width:44px;height:44px;border-radius:12px;border:0;background:#fff;color:var(--navy);display:grid;place-items:center;cursor:pointer;box-shadow:inset 0 0 0 1px rgba(15,23,42,.07);transition:transform .12s,background .15s,opacity .15s;-webkit-tap-highlight-color:transparent;}
+.cnt-btn:active{transform:scale(.93);background:var(--blue-soft);}
+.cnt-btn:disabled{opacity:.35;cursor:default;}
+.cnt-btn .ic{width:18px;height:18px;}
+.counter output{min-width:34px;text-align:center;font-weight:800;font-size:17px;color:var(--navy);}
+
+/* Step nav */
+.step-nav{display:flex;gap:10px;margin-top:26px;}
+.step-nav .btn{flex:1 1 auto;}
+.step-nav #btn-prev{flex:0 0 auto;min-width:92px;}
+.step-nav-note{font-size:12.5px;color:var(--muted);text-align:center;margin-top:12px;line-height:1.55;}
+
+/* Summary card */
+.summary-card{background:linear-gradient(180deg,#14213C 0%,#0F172A 60%,#0D1528 100%);color:#fff;border-radius:var(--r-card);padding:20px;}
+.summary-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px;}
+.summary-head h2{font-size:17px;font-weight:800;letter-spacing:-.015em;}
+.summary-badge{font-size:12px;font-weight:700;color:#BFDBFE;background:rgba(255,255,255,.1);padding:4px 9px;border-radius:999px;white-space:nowrap;}
+.summary-list{display:flex;flex-direction:column;gap:10px;}
+.summary-list > div{display:flex;justify-content:space-between;align-items:baseline;gap:14px;}
+.summary-list dt{flex:0 0 auto;font-size:12.5px;color:rgba(255,255,255,.62);font-weight:600;}
+.summary-list dd{text-align:right;font-size:13.5px;font-weight:600;color:#fff;min-width:0;overflow-wrap:anywhere;line-height:1.5;}
+.summary-list dd.is-empty{color:rgba(255,255,255,.42);font-weight:500;}
+.summary-total{display:flex;justify-content:space-between;align-items:center;gap:10px;background:rgba(255,255,255,.08);border-radius:12px;padding:10px 12px;margin-top:16px;}
+.summary-total span{font-size:12.5px;color:rgba(255,255,255,.66);}
+.summary-total strong{font-size:14.5px;font-weight:700;color:#fff;}
+.summary-note{font-size:12px;color:rgba(255,255,255,.55);margin-top:10px;line-height:1.55;}
+
+.summary-mobile .summary-toggle{appearance:none;-webkit-appearance:none;width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;background:none;border:0;color:#fff;padding:4px 0 2px;min-height:48px;cursor:pointer;text-align:left;-webkit-tap-highlight-color:transparent;}
+.summary-toggle > span{display:flex;flex-direction:column;gap:2px;min-width:0;}
+.summary-toggle b{font-size:15px;font-weight:800;}
+.summary-toggle small{font-size:12.5px;color:rgba(255,255,255,.65);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:260px;}
+.summary-toggle > .ic{width:20px;height:20px;color:rgba(255,255,255,.7);transition:transform .2s;}
+.summary-mobile.is-open .summary-toggle > .ic{transform:rotate(180deg);}
+.summary-mobile-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .25s ease-out;}
+.summary-mobile-body > div{overflow:hidden;min-height:0;}
+.summary-body-inner{padding-top:14px;}
+.summary-mobile.is-open .summary-mobile-body{grid-template-rows:1fr;}
+
+/* ---------- Bottom bar ---------- */
+.bottom-bar{
+  position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:8px;
+  padding:10px 12px calc(10px + env(safe-area-inset-bottom));
+  background:rgba(255,255,255,.95);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+  border-top:1px solid var(--line);
+}
+.bb-btn{appearance:none;-webkit-appearance:none;height:48px;border-radius:var(--r-md);border:0;font-size:14px;font-weight:800;display:flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;cursor:pointer;white-space:nowrap;letter-spacing:-.02em;transition:transform .12s;-webkit-tap-highlight-color:transparent;}
+.bb-btn .ic{width:18px;height:18px;}
+.bb-btn:active{transform:scale(.96);}
+.bb-call{background:var(--fill);color:var(--navy);}
+.bb-kakao{background:var(--kakao);color:var(--kakao-ink);}
+.bb-book{background:var(--blue);color:#fff;}
+@media (min-width:880px){
+  .bottom-bar{display:none;}
+  body{padding-bottom:0;}
+}
+
+/* ---------- Sheets ---------- */
+.sheet-wrap{position:fixed;inset:0;z-index:100;display:flex;align-items:flex-end;justify-content:center;}
+.sheet-backdrop{position:absolute;inset:0;background:rgba(15,23,42,.55);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);animation:fadeIn .2s ease-out;}
+.sheet{
+  position:relative;width:min(100%,540px);max-height:88dvh;overflow-y:auto;-webkit-overflow-scrolling:touch;
+  background:#fff;border-radius:24px 24px 0 0;padding:10px 20px calc(22px + env(safe-area-inset-bottom));
+  box-shadow:var(--shadow-sheet);animation:sheetUp .28s cubic-bezier(.2,.8,.2,1);outline:none;
+}
+@keyframes sheetUp{from{transform:translateY(44px);opacity:.5;}to{transform:translateY(0);opacity:1;}}
+@keyframes fadeIn{from{opacity:0;}to{opacity:1;}}
+@media (min-width:640px){
+  .sheet-wrap{align-items:center;padding:24px;}
+  .sheet{border-radius:24px;padding-bottom:24px;}
+}
+.sheet-handle{width:40px;height:4px;border-radius:2px;background:#D5DCE7;margin:2px auto 14px;}
+@media (min-width:640px){.sheet-handle{display:none;}}
+.sheet-close{appearance:none;-webkit-appearance:none;position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;border:0;background:var(--fill);color:var(--navy);display:grid;place-items:center;cursor:pointer;}
+.sheet-close .ic{width:18px;height:18px;}
+.sheet-icon{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;margin-bottom:12px;}
+.sheet-icon .ic{width:24px;height:24px;}
+.sheet-icon.ok{background:var(--blue-soft);color:var(--blue);}
+.sheet h2{font-size:20px;font-weight:800;letter-spacing:-.025em;color:var(--navy);margin:0 0 6px;padding-right:34px;line-height:1.35;}
+.sheet-desc{font-size:14px;color:var(--muted);line-height:1.65;margin:0 0 16px;}
+.notice-box{display:flex;gap:9px;align-items:flex-start;background:#FFF7E6;color:#7A4A05;border-radius:var(--r-md);padding:12px 14px;font-size:13px;line-height:1.55;margin-bottom:14px;}
+.notice-box .ic{width:18px;height:18px;color:var(--amber);margin-top:1px;}
+.guide-list{display:flex;flex-direction:column;gap:8px;margin-bottom:14px;}
+.guide-list li{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:var(--text);line-height:1.55;}
+.guide-num{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--blue-soft);color:var(--blue-dark);font-size:12px;font-weight:800;display:grid;place-items:center;margin-top:1px;}
+.guide-list b{color:var(--navy);font-weight:800;}
+.copy-box{background:var(--fill);border-radius:var(--r-md);padding:14px;max-height:230px;overflow-y:auto;-webkit-overflow-scrolling:touch;}
+.copy-box pre{margin:0;font-family:inherit;font-size:13.5px;line-height:1.68;color:var(--navy);white-space:pre-wrap;word-break:break-word;user-select:text;-webkit-user-select:text;}
+.copy-hint{font-size:12px;color:var(--muted);margin-top:8px;line-height:1.5;}
+.copy-status{display:flex;gap:6px;align-items:flex-start;font-size:13px;font-weight:600;margin-top:10px;line-height:1.5;}
+.copy-status .ic{width:16px;height:16px;margin-top:2px;}
+.copy-status.ok{color:var(--green);}
+.copy-status.warn{color:var(--amber-ink);}
+.sheet-actions{display:flex;flex-direction:column;gap:10px;margin-top:16px;}
+.sheet-actions .btn{font-size:14.5px;padding:0 12px;}
+.sheet-note{font-size:12.5px;color:var(--muted);margin-top:12px;line-height:1.6;text-align:center;}
+
+/* ---------- Toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:calc(88px + env(safe-area-inset-bottom));transform:translate(-50%,10px);z-index:90;
+  background:rgba(15,23,42,.95);color:#fff;font-size:13.5px;font-weight:600;padding:11px 16px;border-radius:999px;
+  opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;max-width:calc(100vw - 32px);text-align:center;box-shadow:var(--shadow-sheet);line-height:1.45;
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0);}
+@media (min-width:880px){.toast{bottom:30px;}}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+</head>
+<body data-view="home">
+
+<!-- ==== SVG sprite: icons, logo ==== -->
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+  <!-- icons -->
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></symbol>
+  <symbol id="i-plane" viewBox="0 0 24 24"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-suitcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M8 11v5"/><path d="M16 11v5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-check-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+  <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="M5 12h14"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="M6 6l12 12"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4"/><path d="M5 4h11l-1.8 3.5L16 11H5"/></symbol>
+  <symbol id="i-crown" viewBox="0 0 24 24"><path d="M11.6 3.3a.5.5 0 0 1 .8 0l2.9 5.6a1 1 0 0 0 1.5.3l4.3-3.7a.5.5 0 0 1 .8.5l-2.8 10.2a1 1 0 0 1-1 .8H5.8a1 1 0 0 1-1-.7L2 6a.5.5 0 0 1 .8-.5l4.3 3.7a1 1 0 0 0 1.5-.3z"/><path d="M5 21h14"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+  <symbol id="i-map" viewBox="0 0 24 24"><path d="M14.1 5.6a2 2 0 0 0 1.8 0l3.6-1.8A1 1 0 0 1 21 4.6v12.8a1 1 0 0 1-.6.9l-4.5 2.3a2 2 0 0 1-1.8 0l-4.2-2.1a2 2 0 0 0-1.8 0l-3.7 1.8A1 1 0 0 1 3 19.4V6.6a1 1 0 0 1 .6-.9l4.5-2.3a2 2 0 0 1 1.8 0z"/><path d="M15 5.8v15"/><path d="M9 3.2v15"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.7 9a1 1 0 0 1-.6 0C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.2-2.7a1.2 1.2 0 0 1 1.5 0C14.5 3.8 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-swap" viewBox="0 0 24 24"><path d="m8 3-4 4 4 4"/><path d="M4 7h16"/><path d="m16 21 4-4-4-4"/><path d="M20 17H4"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></symbol>
+  <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.58 1.1 6.47L12 17.45 6.2 20.5l1.1-6.47L2.6 9.45l6.5-.95z"/></symbol>
+
+  <symbol id="logo-mark" viewBox="0 0 32 32">
+    <rect width="32" height="32" rx="9" fill="#2563EB"/>
+    <path d="M7 21.5v-6.8c0-2.4 1.5-3.8 3.9-3.8h7.6c1.5 0 2.8.6 3.7 1.7l2.5 3c1.2.3 2.1 1.3 2.1 2.7v3.2" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M7 17.6h18.8" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round"/>
+    <circle cx="11.2" cy="21.4" r="2.3" fill="#fff"/>
+    <circle cx="21.6" cy="21.4" r="2.3" fill="#fff"/>
+  </symbol>
+</svg>
+
+<!-- ==== Top bar ==== -->
+<header class="topbar">
+  <div class="topbar-in">
+    <button type="button" class="brand" data-goto="home" aria-label="동행콜밴 홈으로">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><use href="#logo-mark"/></svg>
+      <span>동행콜밴</span>
+    </button>
+    <nav class="view-switch" aria-label="화면 전환">
+      <button type="button" class="seg is-active" id="tab-home" aria-current="page">홈</button>
+      <button type="button" class="seg" id="tab-booking">온라인 예약</button>
+    </nav>
+    <a class="phone-quick" href="tel:01023156496" aria-label="전화 상담 010-2315-6496">
+      <svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>
+      <span class="phone-label">010-2315-6496</span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ================= HOME VIEW ================= -->
+<section id="view-home" class="view" aria-label="홈">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="container hero-in">
+      <div class="hero-copy">
+        <span class="hero-badge"><svg class="ic" aria-hidden="true"><use href="#i-plane"/></svg>인천·김포공항 · 전국 맞춤 이동</span>
+        <h1>인천·김포공항<br>프라이빗 콜밴 <span class="accent">&amp; 전국 맞춤 이동</span></h1>
+        <p class="hero-sub">예약 응대부터 목적지 도착까지, 한 팀을 위한 전담 이동. 인천·김포공항 픽업과 샌딩은 물론 골프 라운딩, VIP 의전, 웨딩 카까지 목적과 인원에 맞는 차량과 동선을 제안합니다.</p>
+        <div class="hero-cta">
+          <button type="button" class="btn btn-blue" data-goto="booking">
+            <svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg>실시간 예약하기
+          </button>
+          <a class="btn btn-ghost-white" href="tel:01023156496">
+            <svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>전화 상담 010-2315-6496
+          </a>
+          <a class="btn btn-kakao" href="https://open.kakao.com/o/sC4eHgCi" target="_blank" rel="noopener noreferrer">
+            <svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>카톡 상담
+          </a>
+        </div>
+        <ul class="hero-points">
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg>인천·김포공항 전담</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg>상담 후 확정 정찰제</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg>야간·새벽 운행 상담</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hv-head">
+          <span class="hv-code">ICN · GMP</span>
+          <span class="hv-live"><i></i>예약 접수 중</span>
+        </div>
+        <div class="hv-node">
+          <span class="hv-dot"></span>
+          <div><b>인천공항 · 김포공항</b><span>제1·2터미널 · 국내선</span></div>
+        </div>
+        <svg class="hv-arc" viewBox="0 0 300 70" fill="none" aria-hidden="true">
+          <path d="M16 60 C 80 6, 215 4, 278 50" stroke="rgba(147,197,253,.7)" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="0.5 8"/>
+          <g transform="translate(252 24) rotate(26) scale(1.15)">
+            <path d="M21 16v-2l-8-5V3.5c0-.8-.7-1.5-1.5-1.5S10 2.7 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z" fill="#BFDBFE"/>
+          </g>
+        </svg>
+        <div class="hv-node">
+          <span class="hv-dot alt"></span>
+          <div><b>서울 · 수도권 · 전국</b><span>호텔 · 자택 · 골프장 · 예식장</span></div>
+        </div>
+        <div class="hv-van">
+          <img src="carnival.jpg" alt="기아 카니발 콜밴 공항 픽업" width="1200" height="675" decoding="async">
+        </div>
+        <div class="hv-chips"><span>정시 픽업</span><span>야간·새벽 운행</span><span>정찰제 요금</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Services -->
+  <section class="block" aria-labelledby="h-services">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="h-services">여정에 맞는 이동, 동행콜밴이 함께합니다</h2>
+        <p>공항 픽업부터 골프 라운딩, VIP 의전, 웨딩 카까지. 이동 목적과 인원에 맞는 차량과 동선을 세심하게 맞춰 드립니다.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <svg class="ic" aria-hidden="true"><use href="#i-plane"/></svg>
+          <h3>공항 픽업 · 샌딩</h3>
+          <p>인천·김포공항 정시 운행과 도착 픽업. 편명과 터미널을 미리 확인해 기다리지 않도록 안내합니다.</p>
+        </article>
+        <article class="service-card">
+          <svg class="ic" aria-hidden="true"><use href="#i-map"/></svg>
+          <h3>시내 · 근교 이동</h3>
+          <p>서울 도심과 수도권을 자유롭게 오가는 프라이빗 이동. 여러 곳을 들르는 일정도 유연하게 조율합니다.</p>
+        </article>
+        <article class="service-card">
+          <svg class="ic" aria-hidden="true"><use href="#i-flag"/></svg>
+          <h3>골프 라운딩 대절</h3>
+          <p>새벽 라운딩 출발부터 귀가까지. 골프백 적재에 여유 있는 차량으로 편안한 하루를 준비합니다.</p>
+        </article>
+        <article class="service-card">
+          <svg class="ic" aria-hidden="true"><use href="#i-crown"/></svg>
+          <h3>VIP 의전 서비스</h3>
+          <p>비즈니스 방문과 귀빈 의전을 위한 조용하고 정돈된 이동. 일정에 맞춰 세심하게 응대합니다.</p>
+        </article>
+        <article class="service-card">
+          <svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>
+          <h3>웨딩 카 서비스</h3>
+          <p>결혼식 본식과 웨딩 촬영 이동까지. 예식장·촬영지·폐백 동선을 맞춰 깔끔하게 지원합니다.</p>
+        </article>
+        <article class="service-card">
+          <svg class="ic" aria-hidden="true"><use href="#i-route"/></svg>
+          <h3>투어 &amp; 맞춤 일정</h3>
+          <p>당일 관광부터 장거리 이동까지, 목적에 맞는 일정을 함께 설계하고 전담 차량으로 안내합니다.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vehicles -->
+  <section class="block band-white" aria-labelledby="h-vehicles">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="h-vehicles">보유 차량 안내</h2>
+        <p>인원과 수하물, 이동 목적에 맞는 차량을 배차해 드립니다. 스타리아 · 카니발 · 쏠라티 모두 기사가 직접 운행합니다.</p>
+      </div>
+      <div class="vehicle-grid">
+
+        <article class="vehicle-card">
+          <div class="vehicle-art">
+            <span class="vehicle-tag">프리미엄 미니밴</span>
+            <img class="vphoto" src="staria.jpg" alt="현대 스타리아 콜밴" width="1200" height="675" loading="lazy" decoding="async">
+          </div>
+          <div class="vehicle-body">
+            <div class="vehicle-head"><h3>스타리아</h3><span class="vehicle-seat">최대 7인승</span></div>
+            <p class="vehicle-desc">여유로운 실내와 넓은 적재 공간을 갖춘 프리미엄 미니밴. 소가족 여행과 공항 이동에 부담이 없습니다.</p>
+            <dl class="spec">
+              <div><dt>승차 인원</dt><dd>최대 7명</dd></div>
+              <div><dt>수하물</dt><dd>캐리어 6~8개</dd></div>
+            </dl>
+            <div class="tag-row"><span class="tag">가족 여행</span><span class="tag">공항 픽업</span><span class="tag">비즈니스</span></div>
+            <button type="button" class="btn btn-soft btn-block btn-sm" data-pick-vehicle="staria">이 차량으로 예약하기</button>
+          </div>
+        </article>
+
+        <article class="vehicle-card">
+          <div class="vehicle-art">
+            <span class="vehicle-tag">가장 많이 찾는 차량</span>
+            <img class="vphoto" src="carnival.jpg" alt="기아 카니발 콜밴" width="1200" height="675" loading="lazy" decoding="async">
+          </div>
+          <div class="vehicle-body">
+            <div class="vehicle-head"><h3>카니발</h3><span class="vehicle-seat">최대 7인승</span></div>
+            <p class="vehicle-desc">안정적인 승차감과 실용적인 공간을 겸비한 베스트셀러 미니밴. 가족 여행과 골프 라운딩에 두루 잘 맞습니다.</p>
+            <dl class="spec">
+              <div><dt>승차 인원</dt><dd>최대 7명</dd></div>
+              <div><dt>수하물</dt><dd>캐리어 5~7개</dd></div>
+            </dl>
+            <div class="tag-row"><span class="tag">가족 여행</span><span class="tag">골프 라운딩</span><span class="tag">장거리 이동</span></div>
+            <button type="button" class="btn btn-soft btn-block btn-sm" data-pick-vehicle="carnival">이 차량으로 예약하기</button>
+          </div>
+        </article>
+
+        <article class="vehicle-card">
+          <div class="vehicle-art">
+            <span class="vehicle-tag">단체 · 의전</span>
+            <img class="vphoto" src="solati.jpg" alt="현대 쏠라티 콜밴" width="1200" height="675" loading="lazy" decoding="async">
+          </div>
+          <div class="vehicle-body">
+            <div class="vehicle-head"><h3>쏠라티</h3><span class="vehicle-seat">15~16인승</span></div>
+            <p class="vehicle-desc">단체 이동을 위한 넉넉한 미니버스. 골프 모임, VIP 의전, 웨딩·단체 투어에 특히 좋습니다.</p>
+            <dl class="spec">
+              <div><dt>승차 인원</dt><dd>15~16명</dd></div>
+              <div><dt>수하물</dt><dd>캐리어 12~16개</dd></div>
+            </dl>
+            <div class="tag-row"><span class="tag">단체 여행</span><span class="tag">VIP 의전</span><span class="tag">웨딩·투어</span></div>
+            <button type="button" class="btn btn-soft btn-block btn-sm" data-pick-vehicle="solati">이 차량으로 예약하기</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="block" aria-labelledby="h-pricing">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="h-pricing">투명 요금 안내</h2>
+        <p>구간과 차량, 인원, 시간대를 기준으로 상담 후 확정되는 정찰제입니다. 확정된 요금 외 추가 비용이 생기는 경우에는 예약 전에 미리 안내드립니다.</p>
+      </div>
+      <div class="price-grid">
+
+        <article class="price-card is-feature">
+          <div class="price-head"><h3>공항 픽업 · 샌딩</h3><span class="price-tag">가장 많이 찾는</span></div>
+          <div class="price-main"><strong>상담 후 확정</strong><span>정찰제 요금</span></div>
+          <p>인천·김포공항과 서울·수도권 전 지역을 연결합니다. 편명과 터미널에 맞춰 정시 픽업합니다.</p>
+          <ul class="check-list">
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>도착 시간에 맞춘 픽업 · 샌딩</li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>편명·터미널 사전 확인</li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>야간·새벽 운행 상담 가능</li>
+          </ul>
+          <button type="button" class="btn btn-soft btn-block" data-goto="booking" data-service="airport">예약 상담하기</button>
+        </article>
+
+        <article class="price-card">
+          <div class="price-head"><h3>시내 · 근교 이동</h3></div>
+          <div class="price-main"><strong>상담 후 확정</strong><span>정찰제 요금</span></div>
+          <p>서울 도심과 경기 근교를 자유롭게 오가는 이동. 정차 횟수와 동선을 반영해 요금을 안내합니다.</p>
+          <ul class="check-list">
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>목적지·경유지 일정 조율</li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>다중 정차·대기 시간 사전 안내</li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>기사 포함 전용 차량 배차</li>
+          </ul>
+          <button type="button" class="btn btn-soft btn-block" data-goto="booking" data-service="city">예약 상담하기</button>
+        </article>
+
+        <article class="price-card">
+          <div class="price-head"><h3>반일 · 종일 대절</h3></div>
+          <div class="price-main"><strong>상담 후 확정</strong><span>정찰제 요금</span></div>
+          <p>골프 라운딩, 웨딩, 기업 행사, 투어처럼 하루 일정이 있는 날을 위한 전용 차량 대절입니다.</p>
+          <ul class="check-list">
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>반일·종일 일정에 맞춘 맞춤 견적</li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>행사·라운딩 동선 설계</li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>대기·복귀 시간 포함 안내</li>
+          </ul>
+          <button type="button" class="btn btn-soft btn-block" data-goto="booking" data-service="golf">예약 상담하기</button>
+        </article>
+
+      </div>
+      <p class="price-note">
+        <svg class="ic" aria-hidden="true"><use href="#i-info"/></svg>
+        <span>모든 요금은 차량·인원·수하물·구간·시간대를 기준으로 상담 후 확정되는 정찰제입니다. 야간 할증, 다중 정차, 공항 주차비·통행료 등이 발생하는 경우에도 예약 전에 미리 안내드립니다.</span>
+      </p>
+
+      <!-- Regional fare table (정찰제 요금표) -->
+      <div class="fare-board" id="fare-table" aria-labelledby="h-fare">
+        <div class="fare-board-head">
+          <div>
+            <h3 id="h-fare">지역별 공항 콜밴 정찰제 요금표</h3>
+            <p class="fare-board-sub">스타리아·카니발 1~5인 기준 <b>예시 예상 요금</b>입니다. 원하는 지역의 요금을 누르면 예약 화면에 구간이 자동으로 입력됩니다.</p>
+          </div>
+          <ul class="fare-alerts" aria-label="요금 안내 요약">
+            <li>통행료·시간대·경유·대기 등 추가 조건의 적용 방식은 최종 견적에서 확인해 주세요.</li>
+            <li>카드결제 및 세금계산서 발행 시 부가세 10% 별도입니다.</li>
+            <li>스타리아 6인 이상 탑승 시 추가 요금이 발생할 수 있습니다.</li>
+          </ul>
+        </div>
+
+        <div class="fare-tabs-shell">
+          <div class="fare-tabs" role="tablist" aria-label="지역 선택">
+            <button type="button" class="fare-tab is-active" id="fare-tab-seoul" role="tab" aria-selected="true" aria-controls="fare-panel-seoul" data-fare-tab="seoul">
+              <b>서울</b><small>Seoul</small>
+            </button>
+            <button type="button" class="fare-tab" id="fare-tab-gyeonggi" role="tab" aria-selected="false" aria-controls="fare-panel-gyeonggi" data-fare-tab="gyeonggi" tabindex="-1">
+              <b>경기/수도권</b><small>Gyeonggi-do</small>
+            </button>
+            <button type="button" class="fare-tab" id="fare-tab-other" role="tab" aria-selected="false" aria-controls="fare-panel-other" data-fare-tab="other" tabindex="-1">
+              <b>기타 지역</b><small>Other areas (Contact us)</small>
+            </button>
+          </div>
+        </div>
+
+        <div class="fare-search">
+          <label for="fare-search-input">내 지역 검색하기</label>
+          <div class="fare-search-in">
+            <svg class="ic" aria-hidden="true"><use href="#i-search"/></svg>
+            <input id="fare-search-input" type="search" placeholder="예: 강남 / Gangnam / Suwon" autocomplete="off" enterkeyhint="search" aria-describedby="fare-search-status">
+          </div>
+        </div>
+
+        <p class="fare-status" id="fare-search-status" role="status" hidden></p>
+
+        <div class="fare-table-box">
+          <div class="fare-thead">
+            <span>지역</span><span>김포공항</span><span>인천공항</span><span>예약</span>
+          </div>
+          <div class="fare-tbody" id="fare-panel-seoul" role="tabpanel" aria-labelledby="fare-tab-seoul"></div>
+          <div class="fare-tbody" id="fare-panel-gyeonggi" role="tabpanel" aria-labelledby="fare-tab-gyeonggi" hidden></div>
+          <div class="fare-tbody" id="fare-panel-search" hidden>
+            <div id="fare-search-results"></div>
+            <div class="fare-empty" id="fare-search-empty" hidden>
+              <p id="fare-search-empty-text"></p>
+              <div class="fare-empty-actions">
+                <a class="btn btn-soft btn-sm" href="tel:01023156496">전화 010-2315-6496</a>
+                <a class="btn btn-kakao btn-sm" href="https://open.kakao.com/o/sC4eHgCi" target="_blank" rel="noopener noreferrer">카카오톡 상담</a>
+              </div>
+            </div>
+          </div>
+          <div class="fare-other" id="fare-panel-other" role="tabpanel" aria-labelledby="fare-tab-other" hidden>
+            <p>해당 지역은 별도 문의로 안내드립니다. 전화/카톡/홈페이지 문의로 해 주세요.</p>
+            <div class="fare-other-actions">
+              <a class="btn btn-soft btn-sm" href="tel:01023156496">전화</a>
+              <a class="btn btn-kakao btn-sm" href="https://open.kakao.com/o/sC4eHgCi" target="_blank" rel="noopener noreferrer">카톡</a>
+              <button type="button" class="btn btn-blue btn-sm" data-goto="booking" data-service="airport">홈페이지 문의</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 요금 안내 사항 -->
+        <div class="fare-notes" role="note" aria-labelledby="fare-notes-title">
+          <h4 id="fare-notes-title"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg>요금 안내 사항</h4>
+          <ul>
+            <li>위 요금은 <b>스타리아·카니발 기준 예시 예상 요금</b>이며, 실제 금액은 출발지·시간대·차종 확인 후 <b>예약 전 확정</b>됩니다.</li>
+            <li>통행료(공항고속도로 등), 심야·새벽(22:00~05:00) 운행, 경유지 추가 및 장시간 대기 시 추가 요금이 발생할 수 있습니다.</li>
+            <li>6인 이상 탑승 또는 대형 수하물·골프백 다수 적재 시 차종 업그레이드 또는 추가 요금이 적용될 수 있습니다.</li>
+            <li>카드결제 및 세금계산서 발행 시 부가세(10%) 별도입니다.</li>
+            <li>표에 없는 지방 장거리·왕복 일정은 전화(010-2315-6496) 또는 카카오톡 오픈채팅으로 바로 안내해 드립니다.</li>
+          </ul>
+          <div class="fare-notes-actions">
+            <a class="btn btn-soft btn-sm" href="tel:01023156496"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>전화 010-2315-6496</a>
+            <a class="btn btn-kakao btn-sm" href="https://open.kakao.com/o/sC4eHgCi" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>카카오톡 오픈채팅</a>
+          </div>
+        </div>
+
+        <!-- 쏠라티 & 반일/종일 대절 -->
+        <div class="fare-extra">
+          <article class="fare-extra-card">
+            <h4>쏠라티 <span>15인승 대형 밴</span></h4>
+            <p>단체·골프 모임·VIP 의전을 위한 15인승 대형 밴은 <b>구간별 별도 견적</b>으로 안내해 드립니다.</p>
+            <button type="button" class="btn btn-soft btn-sm btn-block" data-pick-vehicle="solati">쏠라티로 예약하기</button>
+          </article>
+          <article class="fare-extra-card">
+            <h4>반일 · 종일 대절</h4>
+            <p>반일 5시간 · 종일 10시간 기준 <b>대절 상담 후 확정</b>. 일정과 동선에 맞춰 견적을 안내해 드립니다.</p>
+            <button type="button" class="btn btn-soft btn-sm btn-block" data-goto="booking" data-service="golf">대절 상담 예약하기</button>
+          </article>
+        </div>
+
+        <!-- 하단 요금 안내 -->
+        <div class="fare-guide">
+          <h3>인천공항 콜밴 요금·가격 안내</h3>
+          <p>아래 표는 지역별 예상 요금입니다. 구간·시간대·경유·대기·통행료 적용 여부에 따라 최종 금액은 예약 전 확정됩니다.</p>
+          <p>앱 택시 요금과 달리, 예약 콜밴은 차종·짐·인원을 미리 확인한 뒤 배차합니다. 표에 없는 지역·왕복·심야는 문의로 안내드립니다.</p>
+          <div class="fare-guide-actions">
+            <button type="button" class="btn btn-blue btn-sm" data-goto="booking">예약·견적 문의</button>
+            <a class="btn btn-soft btn-sm" href="tel:01023156496"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>전화 상담</a>
+            <a class="btn btn-kakao btn-sm" href="https://open.kakao.com/o/sC4eHgCi" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>카카오톡 상담</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="block band-white" aria-labelledby="h-reviews">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="h-reviews">고객 이용 후기</h2>
+        <p>동행콜밴과 함께하신 고객님들의 이야기입니다.</p>
+      </div>
+      <div class="review-grid">
+
+        <article class="review-card">
+          <div class="stars" aria-label="5점 만점에 5점">
+            <svg class="ic ic-star" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true"><use href="#i-star"/></svg>
+          </div>
+          <blockquote>“잠실 자택에서 인천공항 T2까지 5인 가족이 캐리어 3개와 골프백까지 싣고 편하게 이동했습니다. 전날 픽업 위치와 짐을 꼼꼼히 확인해 주시고, 약속 시간에 정확히 도착해 주셔서 감사했습니다.”</blockquote>
+          <div class="review-meta">
+            <span class="review-avatar" aria-hidden="true">김</span>
+            <div><b>김○연 고객님</b><span>인천공항 T2 샌딩 · 카니발</span></div>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div class="stars" aria-label="5점 만점에 5점">
+            <svg class="ic ic-star" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true"><use href="#i-star"/></svg>
+          </div>
+          <blockquote>“새벽 5시 인천공항 출발이었는데 전날 저녁에 기사님께서 픽업 시간을 다시 확인해 주셔서 안심하고 나섰습니다. 운전이 부드럽고 조용해서 아이도 편하게 잤어요.”</blockquote>
+          <div class="review-meta">
+            <span class="review-avatar" aria-hidden="true">박</span>
+            <div><b>박○민 고객님</b><span>인천공항 T1 픽업 · 스타리아</span></div>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div class="stars" aria-label="5점 만점에 5점">
+            <svg class="ic ic-star" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true"><use href="#i-star"/></svg><svg class="ic ic-star" aria-hidden="true"><use href="#i-star"/></svg>
+          </div>
+          <blockquote>“골프 모임 12명이 쏠라티로 김포공항까지 이동했습니다. 골프백을 한 번에 실을 수 있어 차를 나누지 않아도 되어 좋았고, 요금도 상담 때 안내받은 그대로였습니다.”</blockquote>
+          <div class="review-meta">
+            <span class="review-avatar" aria-hidden="true">이</span>
+            <div><b>이○호 고객님</b><span>김포공항 샌딩 · 쏠라티</span></div>
+          </div>
+        </article>
+
+      </div>
+      <p class="sample-note">※ 위 후기는 시안 제작을 위한 예시 후기입니다. 실제 운영 시 실제 이용 후기로 교체해 주세요.</p>
+    </div>
+  </section>
+
+  <!-- Routes -->
+  <section class="block" aria-labelledby="h-routes">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="h-routes">자주 찾는 공항 이동 코스</h2>
+        <p>인천공항·김포공항과 서울·경기 주요 지역을 연결하는 코스입니다. 원하는 코스를 선택하면 예약 화면의 구간 정보에 바로 입력됩니다.</p>
+      </div>
+      <div class="route-grid">
+
+        <article class="route-card">
+          <div class="route-top"><h3>인천공항 ↔ 서울 강남·잠실</h3><span class="route-time"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>약 70~90분</span></div>
+          <div class="route-tags"><span>가족 여행</span><span>수하물 많을 때</span></div>
+          <button type="button" class="route-go" data-from="인천공항 제1·2터미널" data-to="서울 강남·잠실">이 코스로 예약<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+        </article>
+
+        <article class="route-card">
+          <div class="route-top"><h3>인천공항 ↔ 서울 도심(서울역·명동)</h3><span class="route-time"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>약 60~80분</span></div>
+          <div class="route-tags"><span>도심 호텔</span><span>비즈니스</span></div>
+          <button type="button" class="route-go" data-from="인천공항 제1·2터미널" data-to="서울역·명동 일대">이 코스로 예약<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+        </article>
+
+        <article class="route-card">
+          <div class="route-top"><h3>인천공항 ↔ 홍대·마포</h3><span class="route-time"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>약 55~75분</span></div>
+          <div class="route-tags"><span>홍대·마포</span><span>야간 도착</span></div>
+          <button type="button" class="route-go" data-from="인천공항 제1·2터미널" data-to="홍대·마포 일대">이 코스로 예약<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+        </article>
+
+        <article class="route-card">
+          <div class="route-top"><h3>인천공항 ↔ 판교·분당</h3><span class="route-time"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>약 90~110분</span></div>
+          <div class="route-tags"><span>출장</span><span>경기 남부</span></div>
+          <button type="button" class="route-go" data-from="인천공항 제1·2터미널" data-to="판교·분당">이 코스로 예약<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+        </article>
+
+        <article class="route-card">
+          <div class="route-top"><h3>인천공항 ↔ 수원</h3><span class="route-time"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>약 80~100분</span></div>
+          <div class="route-tags"><span>수원·경기 남부</span><span>장거리</span></div>
+          <button type="button" class="route-go" data-from="인천공항 제1·2터미널" data-to="수원 시내">이 코스로 예약<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+        </article>
+
+        <article class="route-card">
+          <div class="route-top"><h3>김포공항 ↔ 서울 강남</h3><span class="route-time"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>약 40~55분</span></div>
+          <div class="route-tags"><span>김포공항</span><span>도심 이동</span></div>
+          <button type="button" class="route-go" data-from="김포공항" data-to="서울 강남">이 코스로 예약<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+        </article>
+
+      </div>
+      <p class="route-note">※ 예상 소요 시간은 교통 상황과 이용 터미널에 따라 달라질 수 있습니다.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block band-white" aria-labelledby="h-faq">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="h-faq">자주 묻는 질문</h2>
+        <p>궁금한 점을 먼저 확인해 보세요. 더 궁금한 내용은 전화나 카카오톡 오픈채팅으로 편하게 문의해 주세요.</p>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a1" id="faq-q1">
+            <span>짐은 몇 개까지 실을 수 있나요?</span>
+            <span class="faq-ic"><svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></span>
+          </button>
+          <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1"><div><p>차량과 탑승 인원에 따라 적재 공간이 달라집니다. 스타리아는 캐리어 6~8개, 카니발은 5~7개, 쏠라티는 12~16개 수준으로 여유 있게 실을 수 있습니다. 골프백·유모차·카시트가 있다면 예약 시 함께 알려 주시면 알맞은 차량을 배정해 드립니다.</p></div></div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a2" id="faq-q2">
+            <span>야간·새벽 비행기도 이용할 수 있나요?</span>
+            <span class="faq-ic"><svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></span>
+          </button>
+          <div class="faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2"><div><p>네, 야간·새벽 시간대 운행 상담이 가능합니다. 새벽 출발 항공편은 전날 저녁까지 예약을 접수해 주시면 여유 있게 배차를 확인해 드립니다. 시간대에 따른 요금은 상담 시 미리 안내드립니다.</p></div></div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a3" id="faq-q3">
+            <span>요금은 어떻게 되나요?</span>
+            <span class="faq-ic"><svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></span>
+          </button>
+          <div class="faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3"><div><p>구간·차량·인원·수하물·시간대를 기준으로 상담 후 확정되는 정찰제입니다. 실제 운행 시간에 따라 요금이 오르지 않으며, 야간 할증·다중 정차·통행료·주차비 등 추가 비용이 발생하는 경우에도 예약 전에 미리 안내드립니다.</p></div></div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a4" id="faq-q4">
+            <span>예약은 어떻게 하나요?</span>
+            <span class="faq-ic"><svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></span>
+          </button>
+          <div class="faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4"><div><p>홈페이지의 '온라인 예약'에서 4단계로 내용을 입력한 뒤 카카오톡 오픈채팅으로 예약 내용을 보내시거나, 대표전화 010-2315-6496으로 전화 주셔도 됩니다. 접수 후 가능 여부와 확정 요금, 배차 정보를 안내드립니다.</p></div></div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a5" id="faq-q5">
+            <span>예약 후 변경이나 취소는 어떻게 하나요?</span>
+            <span class="faq-ic"><svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></span>
+          </button>
+          <div class="faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5"><div><p>일정 변경이나 취소는 출발 전 최대한 빠르게 대표전화 010-2315-6496으로 연락 주세요. 항공편 변경 등으로 픽업 시간이 달라지는 경우에도 전화로 바로 조정해 드립니다.</p></div></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</section>
+
+<!-- ================= BOOKING VIEW ================= -->
+<section id="view-booking" class="view" aria-label="온라인 예약" hidden>
+  <div class="container booking-intro">
+    <h1>온라인 예약</h1>
+    <p>4단계로 간단히 입력하고 <b>카카오톡 오픈채팅</b> 또는 <b>전화</b>로 예약 내용을 보내주세요. 접수 후 가능 여부와 확정 요금, 배차 정보를 안내드립니다.</p>
+  </div>
+
+  <div class="container booking-grid">
+    <div class="booking-main">
+
+      <ol class="stepper" aria-label="예약 단계">
+        <li>
+          <button type="button" class="step-btn is-current" data-step-btn="0" aria-current="step">
+            <span class="step-dot"><span class="step-num">1</span><svg class="step-check" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span>
+            <span class="step-name">기본 정보</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="step-btn" data-step-btn="1">
+            <span class="step-dot"><span class="step-num">2</span><svg class="step-check" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span>
+            <span class="step-name">일정·서비스</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="step-btn" data-step-btn="2">
+            <span class="step-dot"><span class="step-num">3</span><svg class="step-check" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span>
+            <span class="step-name">구간 정보</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="step-btn" data-step-btn="3">
+            <span class="step-dot"><span class="step-num">4</span><svg class="step-check" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span>
+            <span class="step-name">상세 옵션</span>
+          </button>
+        </li>
+      </ol>
+
+      <div class="summary-card summary-mobile" id="summary-mobile">
+        <button type="button" class="summary-toggle" id="sum-mobile-toggle" aria-expanded="false" aria-controls="sum-mobile-body">
+          <span>
+            <b>예약 요약</b>
+            <small id="sum-mobile-line">입력하면 실시간으로 업데이트됩니다</small>
+          </span>
+          <svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+        </button>
+        <div class="summary-mobile-body" id="sum-mobile-body">
+          <div><div class="summary-body-inner summary-body"></div></div>
+        </div>
+      </div>
+
+      <form class="form-card" id="booking-form" novalidate>
+
+        <!-- Step 1 -->
+        <fieldset class="step-panel" data-step="0">
+          <legend class="sr-only">Step 1 · 기본 정보</legend>
+          <div class="step-head">
+            <h2>기본 정보</h2>
+            <p>예약자 성함과 연락 가능한 번호를 입력해 주세요.</p>
+          </div>
+          <div class="step-fields">
+            <div class="field-grid two">
+              <div class="field">
+                <label for="f-name">성함 <em>*</em></label>
+                <input id="f-name" name="name" type="text" autocomplete="name" placeholder="예약자 성함" aria-describedby="err-name">
+                <p class="field-err" id="err-name" role="alert" hidden></p>
+              </div>
+              <div class="field">
+                <label for="f-phone">연락처 <em>*</em></label>
+                <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000" aria-describedby="err-phone">
+                <p class="field-err" id="err-phone" role="alert" hidden></p>
+              </div>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- Step 2 -->
+        <fieldset class="step-panel" data-step="1" hidden>
+          <legend class="sr-only">Step 2 · 일정 및 서비스 유형</legend>
+          <div class="step-head">
+            <h2>일정 및 서비스 유형</h2>
+            <p>이용하실 서비스와 날짜, 시간을 선택해 주세요.</p>
+          </div>
+          <div class="step-fields">
+            <div class="field">
+              <span class="field-label" id="lbl-service">서비스 유형 <em>*</em></span>
+              <div class="choice-grid" role="radiogroup" aria-labelledby="lbl-service" aria-describedby="err-service">
+                <label class="choice">
+                  <input type="radio" name="service" value="airport">
+                  <span class="choice-in">
+                    <svg class="choice-ic" aria-hidden="true"><use href="#i-plane"/></svg>
+                    <span class="choice-tx"><b>공항 샌딩/픽업</b><small>인천·김포공항 정시 운행 및 픽업</small></span>
+                    <span class="choice-check"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span>
+                  </span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="service" value="city">
+                  <span class="choice-in">
+                    <svg class="choice-ic" aria-hidden="true"><use href="#i-map"/></svg>
+                    <span class="choice-tx"><b>시내/근교 여행</b><small>서울·수도권 명소 및 자유로운 여정</small></span>
+                    <span class="choice-check"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span>
+                  </span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="service" value="golf">
+                  <span class="choice-in">
+                    <svg class="choice-ic" aria-hidden="true"><use href="#i-flag"/></svg>
+                    <span class="choice-tx"><b>골프 라운딩 대절</b><small>새벽 라운딩부터 편안한 귀가까지</small></span>
+                    <span class="choice-check"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span>
+                  </span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="service" value="vip">
+                  <span class="choice-in">
+                    <svg class="choice-ic" aria-hidden="true"><use href="#i-crown"/></svg>
+                    <span class="choice-tx"><b>VIP 의전 서비스</b><small>비즈니스·귀빈을 위한 전문 의전</small></span>
+                    <span class="choice-check"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span>
+                  </span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="service" value="wedding">
+                  <span class="choice-in">
+                    <svg class="choice-ic" aria-hidden="true"><use href="#i-heart"/></svg>
+                    <span class="choice-tx"><b>웨딩 카 서비스</b><small>결혼식 본식 및 웨딩 촬영 맞춤 지원</small></span>
+                    <span class="choice-check"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span>
+                  </span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="service" value="tour">
+                  <span class="choice-in">
+                    <svg class="choice-ic" aria-hidden="true"><use href="#i-route"/></svg>
+                    <span class="choice-tx"><b>투어 &amp; 맞춤 일정</b><small>당일 투어·장거리 및 개별 상담 일정</small></span>
+                    <span class="choice-check"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span>
+                  </span>
+                </label>
+              </div>
+              <p class="field-err" id="err-service" role="alert" hidden></p>
+            </div>
+
+            <div class="field-grid two">
+              <div class="field">
+                <label for="f-date">이용 날짜 <em>*</em></label>
+                <input id="f-date" name="date" type="date" aria-describedby="err-date">
+                <p class="field-err" id="err-date" role="alert" hidden></p>
+              </div>
+              <div class="field">
+                <label for="f-time">이용 시간 <em>*</em></label>
+                <input id="f-time" name="time" type="time" aria-describedby="err-time">
+                <p class="field-err" id="err-time" role="alert" hidden></p>
+              </div>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- Step 3 -->
+        <fieldset class="step-panel" data-step="2" hidden>
+          <legend class="sr-only">Step 3 · 구간 정보</legend>
+          <div class="step-head">
+            <h2>구간 정보</h2>
+            <p>출발지와 도착지를 입력해 주세요. 공항 이용 시 편명과 터미널을 함께 적어 주시면 더 정확합니다.</p>
+          </div>
+          <div class="step-fields">
+            <div class="route-fields">
+              <div class="field">
+                <label for="f-from">출발지 <em>*</em></label>
+                <div class="input-icon">
+                  <svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>
+                  <input id="f-from" name="from" type="text" autocomplete="off" placeholder="예: 서울시 송파구 잠실동 자택" aria-describedby="err-from">
+                </div>
+                <p class="field-err" id="err-from" role="alert" hidden></p>
+              </div>
+              <button type="button" class="swap-btn" id="swap-route" aria-label="출발지와 도착지 바꾸기">
+                <svg class="ic" aria-hidden="true"><use href="#i-swap"/></svg>
+              </button>
+              <div class="field">
+                <label for="f-to">도착지 <em>*</em></label>
+                <div class="input-icon">
+                  <svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>
+                  <input id="f-to" name="to" type="text" autocomplete="off" placeholder="예: 인천공항 제2터미널" aria-describedby="err-to">
+                </div>
+                <p class="field-err" id="err-to" role="alert" hidden></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-flight">비행 편명 / 터미널 <small>(선택)</small></label>
+              <input id="f-flight" name="flight" type="text" autocomplete="off" placeholder="예: KE081 / 인천공항 제2터미널">
+              <p class="field-hint">공항 픽업·샌딩 시 도착 또는 출발 편명과 터미널을 적어 주시면 픽업 시간을 더 정확히 맞출 수 있습니다.</p>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- Step 4 -->
+        <fieldset class="step-panel" data-step="3" hidden>
+          <legend class="sr-only">Step 4 · 상세 옵션</legend>
+          <div class="step-head">
+            <h2>상세 옵션</h2>
+            <p>차량과 탑승 인원, 수하물 개수를 선택해 주세요. 요청사항은 자유롭게 적어 주시면 됩니다.</p>
+          </div>
+          <div class="step-fields">
+
+            <div class="field">
+              <span class="field-label" id="lbl-vehicle">차량 선택 <em>*</em></span>
+              <div class="vehicle-pick" role="radiogroup" aria-labelledby="lbl-vehicle" aria-describedby="err-vehicle">
+                <label class="vpick">
+                  <input type="radio" name="vehicle" value="staria">
+                  <span class="vpick-in">
+                    <img class="vpick-art" src="staria.jpg" alt="현대 스타리아 콜밴" width="1200" height="675" loading="lazy" decoding="async">
+                    <span class="vpick-info"><b>스타리아</b><small>최대 7인승 · 캐리어 6~8개</small></span>
+                    <span class="vpick-check"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span>
+                  </span>
+                </label>
+                <label class="vpick">
+                  <input type="radio" name="vehicle" value="carnival" checked>
+                  <span class="vpick-in">
+                    <img class="vpick-art" src="carnival.jpg" alt="기아 카니발 콜밴" width="1200" height="675" loading="lazy" decoding="async">
+                    <span class="vpick-info"><b>카니발</b><small>최대 7인승 · 캐리어 5~7개</small></span>
+                    <span class="vpick-check"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span>
+                  </span>
+                </label>
+                <label class="vpick">
+                  <input type="radio" name="vehicle" value="solati">
+                  <span class="vpick-in">
+                    <img class="vpick-art" src="solati.jpg" alt="현대 쏠라티 콜밴" width="1200" height="675" loading="lazy" decoding="async">
+                    <span class="vpick-info"><b>쏠라티</b><small>15인승 · 캐리어 12~16개</small></span>
+                    <span class="vpick-check"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span>
+                  </span>
+                </label>
+              </div>
+              <p class="field-err" id="err-vehicle" role="alert" hidden></p>
+              <p class="field-hint" id="capacity-hint">6인 이상 탑승 시 차량과 짐에 따라 추가 요금이 발생할 수 있습니다. 정확한 요금은 상담 시 안내드립니다.</p>
+            </div>
+
+            <div class="counter-grid">
+              <div class="counter-box">
+                <div class="counter-label"><b>성인</b><small>만 13세 이상</small></div>
+                <div class="counter">
+                  <button type="button" class="cnt-btn" data-counter="adults" data-delta="-1" aria-label="성인 수 줄이기"><svg class="ic" aria-hidden="true"><use href="#i-minus"/></svg></button>
+                  <output id="cnt-adults" aria-live="polite">1</output>
+                  <button type="button" class="cnt-btn" data-counter="adults" data-delta="1" aria-label="성인 수 늘리기"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></button>
+                </div>
+              </div>
+              <div class="counter-box">
+                <div class="counter-label"><b>소아</b><small>만 12세 이하</small></div>
+                <div class="counter">
+                  <button type="button" class="cnt-btn" data-counter="children" data-delta="-1" aria-label="소아 수 줄이기"><svg class="ic" aria-hidden="true"><use href="#i-minus"/></svg></button>
+                  <output id="cnt-children" aria-live="polite">0</output>
+                  <button type="button" class="cnt-btn" data-counter="children" data-delta="1" aria-label="소아 수 늘리기"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></button>
+                </div>
+              </div>
+              <div class="counter-box wide">
+                <div class="counter-label"><b>수하물</b><small>캐리어 기준 · 기내 가방·유모차는 요청사항에 적어 주세요</small></div>
+                <div class="counter">
+                  <button type="button" class="cnt-btn" data-counter="luggage" data-delta="-1" aria-label="수하물 수 줄이기"><svg class="ic" aria-hidden="true"><use href="#i-minus"/></svg></button>
+                  <output id="cnt-luggage" aria-live="polite">2</output>
+                  <button type="button" class="cnt-btn" data-counter="luggage" data-delta="1" aria-label="수하물 수 늘리기"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></button>
+                </div>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-note">추가 요청사항 <small>(선택)</small></label>
+              <textarea id="f-note" name="note" rows="3" placeholder="예: 유아 카시트 1개, 골프백 2개 포함, 픽업 위치 상세 안내"></textarea>
+            </div>
+
+          </div>
+        </fieldset>
+
+        <div class="step-nav">
+          <button type="button" class="btn btn-soft" id="btn-prev" hidden>
+            <svg class="ic" aria-hidden="true"><use href="#i-arrow-left"/></svg>이전
+          </button>
+          <button type="button" class="btn btn-blue" id="btn-next">
+            다음 단계<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+          </button>
+          <button type="submit" class="btn btn-kakao" id="btn-submit" hidden>
+            <svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><span>카카오톡으로 예약 내용 보내기</span>
+          </button>
+        </div>
+        <p class="step-nav-note">접수 후 가능 여부와 확정 요금, 배차 정보를 카카오톡 또는 전화로 안내드립니다.</p>
+      </form>
+    </div>
+
+    <aside class="booking-side" aria-label="예약 요약">
+      <div class="summary-card">
+        <div class="summary-head">
+          <h2>예약 요약</h2>
+          <span class="summary-badge" data-sum="stepbadge">Step 1/4</span>
+        </div>
+        <div class="summary-body"></div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+</main>
+
+<!-- ==== Footer ==== -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <span class="brand-row">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><use href="#logo-mark"/></svg>
+        <span>동행콜밴</span>
+      </span>
+      <p>인천·김포공항 프라이빗 콜밴과 전국 맞춤 이동을 함께합니다. 스타리아 · 카니발 · 쏠라티.</p>
+    </div>
+    <div class="footer-col">
+      <h4>바로가기</h4>
+      <button type="button" data-goto="home">홈</button>
+      <button type="button" data-goto="booking">온라인 예약</button>
+      <a href="https://open.kakao.com/o/sC4eHgCi" target="_blank" rel="noopener noreferrer">카카오톡 오픈채팅</a>
+    </div>
+    <div class="footer-col">
+      <h4>고객 문의</h4>
+      <a class="footer-phone" href="tel:01023156496">
+        <svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>010-2315-6496
+      </a>
+      <a class="btn btn-kakao btn-sm" href="https://open.kakao.com/o/sC4eHgCi" target="_blank" rel="noopener noreferrer">
+        <svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>카카오톡 오픈채팅
+      </a>
+      <div class="footer-kakao-backup">
+        <span class="footer-kakao-label">백업 카카오톡 ID</span>
+        <strong class="footer-kakao-value" id="footer-kakao-id">lin8105</strong>
+        <button type="button" class="footer-kakao-copy" data-copy-kakao-id data-copy-label="복사" aria-label="카카오톡 ID lin8105 복사">
+          <svg class="ic" aria-hidden="true"><use href="#i-copy"/></svg><span>복사</span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="container footer-bottom">© 2026 동행콜밴. All rights reserved.</div>
+</footer>
+
+<!-- ==== Mobile bottom bar ==== -->
+<nav class="bottom-bar" aria-label="빠른 상담 및 예약">
+  <a class="bb-btn bb-call" href="tel:01023156496">
+    <svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg><span>전화</span>
+  </a>
+  <a class="bb-btn bb-kakao" href="https://open.kakao.com/o/sC4eHgCi" target="_blank" rel="noopener noreferrer">
+    <svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><span>카카오톡</span>
+  </a>
+  <button type="button" class="bb-btn bb-book" id="bb-book">
+    <svg class="ic" id="bb-book-icon" aria-hidden="true"><use href="#i-calendar"/></svg><span id="bb-book-label">온라인 예약</span>
+  </button>
+</nav>
+
+<!-- ==== Confirm sheet ==== -->
+<div class="sheet-wrap" id="confirm-sheet" hidden>
+  <div class="sheet-backdrop" data-close-sheet></div>
+  <section class="sheet" role="dialog" aria-modal="true" aria-labelledby="confirm-title" tabindex="-1">
+    <div class="sheet-handle" aria-hidden="true"></div>
+    <button type="button" class="sheet-close" data-close-sheet aria-label="닫기"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <div class="sheet-icon ok"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></div>
+    <h2 id="confirm-title">예약 내용이 준비되었습니다</h2>
+    <p class="sheet-desc">아래 예약 내용을 확인한 뒤 카카오톡 오픈채팅으로 붙여넣어 보내주세요. 접수 후 가능 여부와 확정 요금, 배차 정보를 안내드립니다.</p>
+    <div class="copy-box"><pre id="confirm-text"></pre></div>
+    <p class="copy-hint">복사 버튼이 동작하지 않으면 내용을 길게 눌러 선택한 뒤 복사해 주세요.</p>
+    <p class="copy-status" id="copy-status"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg><span id="copy-status-text"></span></p>
+    <ol class="guide-list">
+      <li><span class="guide-num">1</span><span>위 예약 내용이 복사되었는지 확인합니다. 복사가 안 되면 아래 <b>예약 내용 다시 복사</b>를 눌러주세요.</span></li>
+      <li><span class="guide-num">2</span><span>아래 <b>카카오톡 오픈채팅 바로 열기</b> 버튼을 눌러 오픈채팅을 열고, 복사한 내용을 붙여넣어 전송합니다.</span></li>
+    </ol>
+    <div class="sheet-actions">
+      <a class="btn btn-kakao btn-block" href="https://open.kakao.com/o/sC4eHgCi" target="_blank" rel="noopener noreferrer">
+        <svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><span>카카오톡 오픈채팅 바로 열기</span>
+      </a>
+      <button type="button" class="btn btn-soft btn-block" id="confirm-copy">
+        <svg class="ic" aria-hidden="true"><use href="#i-copy"/></svg><span>예약 내용 다시 복사</span>
+      </button>
+      <a class="btn btn-blue btn-block" href="tel:01023156496">
+        <svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg><span>전화 바로 걸기 010-2315-6496</span>
+      </a>
+    </div>
+    <p class="sheet-note">오픈채팅이 열리지 않으면 카카오톡에서 ID <b>lin8105</b>를 검색해 주세요. 전화 상담은 010-2315-6496으로 연결됩니다.</p>
+  </section>
+</div>
+
+<!-- ==== Toast ==== -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<noscript>
+  <div style="padding:16px;text-align:center;background:#FEF3C7;color:#7A4A05;font-size:14px;">예약 기능을 사용하려면 브라우저에서 자바스크립트를 허용해 주세요. 전화 상담: 010-2315-6496</div>
+</noscript>
+
+<script>
+(function(){
+  'use strict';
+
+  var $ = function(sel, root){ return (root || document).querySelector(sel); };
+  var $$ = function(sel, root){ return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
+
+  var TEL = 'tel:01023156496';
+  var KAKAO_ID = 'lin8105';
+  var SERVICES = {
+    airport:{ name:'공항 샌딩/픽업' },
+    city:{ name:'시내/근교 여행' },
+    golf:{ name:'골프 라운딩 대절' },
+    vip:{ name:'VIP 의전 서비스' },
+    wedding:{ name:'웨딩 카 서비스' },
+    tour:{ name:'투어 & 맞춤 일정' }
+  };
+
+  var VEHICLES = {
+    staria:{ name:'스타리아', seats:7 },
+    carnival:{ name:'카니발', seats:7 },
+    solati:{ name:'쏠라티', seats:15 }
+  };
+
+  var DRAFT_KEY = 'donghaeng-callvan-draft-v1';
+  var DAYS = ['일','월','화','수','목','금','토'];
+
+  var state = {
+    step:0, name:'', phone:'', service:'', date:'', time:'',
+    from:'', to:'', flight:'', vehicle:'carnival',
+    adults:1, children:0, luggage:2, note:''
+  };
+
+  var form = $('#booking-form');
+  var els = {
+    name: $('#f-name'), phone: $('#f-phone'), date: $('#f-date'), time: $('#f-time'),
+    from: $('#f-from'), to: $('#f-to'), flight: $('#f-flight'), note: $('#f-note')
+  };
+  var stepPanels = $$('.step-panel');
+  var stepBtns = $$('.step-btn');
+  var currentView = 'home';
+  var lastFocus = null;
+  var toastTimer = null;
+
+  function prefersReduced(){
+    return window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  }
+  function clampInt(v, min, max, fallback){
+    var n = parseInt(v, 10);
+    if(isNaN(n)) n = fallback;
+    return Math.max(min, Math.min(max, n));
+  }
+  function digits(s){ return String(s || '').replace(/\D/g, ''); }
+  function norm(s){ return String(s || '').replace(/\s+/g, '').toLowerCase(); }
+  function pad2(n){ return (n < 10 ? '0' : '') + n; }
+  function todayStr(){
+    var d = new Date();
+    return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate());
+  }
+  function addDaysStr(days){
+    var d = new Date();
+    d.setDate(d.getDate() + days);
+    return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate());
+  }
+  function fmtDate(s){
+    if(!s) return '';
+    var p = s.split('-'); if(p.length !== 3) return s;
+    var y = Number(p[0]), m = Number(p[1]), d = Number(p[2]);
+    var dt = new Date(y, m - 1, d);
+    return y + '년 ' + m + '월 ' + d + '일 (' + DAYS[dt.getDay()] + ')';
+  }
+  function fmtTime(s){
+    if(!s) return '';
+    var p = s.split(':'); if(p.length < 2) return s;
+    var h = Number(p[0]), mi = Number(p[1]);
+    var ap = h < 12 ? '오전' : '오후';
+    var hh = h % 12 === 0 ? 12 : h % 12;
+    return ap + ' ' + hh + ':' + pad2(mi);
+  }
+  function formatPhone(v){
+    var d = digits(v).slice(0, 11);
+    if(!d) return '';
+    if(d.slice(0, 2) === '02'){
+      if(d.length <= 2) return d;
+      if(d.length <= 6) return d.slice(0, 2) + '-' + d.slice(2);
+      if(d.length <= 9) return d.slice(0, 2) + '-' + d.slice(2, 5) + '-' + d.slice(5);
+      return d.slice(0, 2) + '-' + d.slice(2, 6) + '-' + d.slice(6);
+    }
+    if(d.length <= 3) return d;
+    if(d.length <= 7) return d.slice(0, 3) + '-' + d.slice(3);
+    if(d.length <= 10) return d.slice(0, 3) + '-' + d.slice(3, 6) + '-' + d.slice(6);
+    return d.slice(0, 3) + '-' + d.slice(3, 7) + '-' + d.slice(7);
+  }
+
+  /* ---------- Fare table (정찰제 요금표) ---------- */
+  var FARE_SEOUL = [
+    { k:'김포공항', en:'Gimpo Airport', g:0, i:70000, book:'김포공항' },
+    { k:'강남구', en:'Gangnam-gu', g:60000, i:90000 },
+    { k:'개포동', en:'Gaepo-dong', g:60000, i:90000 },
+    { k:'일원, 세곡, 자곡', en:'Irwon, Segok, Jagok', g:65000, i:95000 },
+    { k:'강동구', en:'Gangdong-gu', g:65000, i:95000 },
+    { k:'상일, 명일동', en:'Sangil, Myeongil-dong', g:60000, i:95000 },
+    { k:'강북구', en:'Gangbuk-gu', g:60000, i:90000 },
+    { k:'강서구', en:'Gangseo-gu', g:40000, i:75000 },
+    { k:'관악구', en:'Gwanak-gu', g:50000, i:80000 },
+    { k:'광진구', en:'Gwangjin-gu', g:60000, i:90000 },
+    { k:'구로구', en:'Guro-gu', g:50000, i:75000 },
+    { k:'금천구', en:'Geumcheon-gu', g:50000, i:75000 },
+    { k:'노원구', en:'Nowon-gu', g:65000, i:100000 },
+    { k:'도봉구', en:'Dobong-gu', g:65000, i:100000 },
+    { k:'동대문구', en:'Dongdaemun-gu', g:55000, i:90000 },
+    { k:'동작구', en:'Dongjak-gu', g:50000, i:80000 },
+    { k:'마포구', en:'Mapo-gu', g:50000, i:75000 },
+    { k:'서대문구', en:'Seodaemun-gu', g:50000, i:80000 },
+    { k:'서초구', en:'Seocho-gu', g:55000, i:90000 },
+    { k:'성동구', en:'Seongdong-gu', g:55000, i:85000 },
+    { k:'성북구', en:'Seongbuk-gu', g:55000, i:85000 },
+    { k:'송파구', en:'Songpa-gu', g:60000, i:90000 },
+    { k:'양천구', en:'Yangcheon-gu', g:40000, i:75000 },
+    { k:'영등포구', en:'Yeongdeungpo-gu', g:50000, i:75000 },
+    { k:'용산구', en:'Yongsan-gu', g:55000, i:85000 },
+    { k:'은평구', en:'Eunpyeong-gu', g:50000, i:80000 },
+    { k:'종로구', en:'Jongno-gu', g:55000, i:85000 },
+    { k:'중구', en:'Jung-gu', g:55000, i:85000 },
+    { k:'중랑구', en:'Jungnang-gu', g:65000, i:90000 }
+  ];
+  var FARE_GYEONGGI = [
+    { k:'가평역', en:'Gapyeong Station area', g:130000, i:160000 },
+    { k:'고양시 (일산, 덕양 포함)', en:'Goyang-si (Ilsan, Deogyang)', g:45000, i:75000 },
+    { k:'고양 벽제', en:'Goyang Byeokje', g:60000, i:85000 },
+    { k:'과천시', en:'Gwacheon-si', g:70000, i:90000 },
+    { k:'광명[역]', en:'Gwangmyeong (station)', g:55000, i:80000 },
+    { k:'광주시', en:'Gwangju-si', g:95000, i:120000 },
+    { k:'곤지암', en:'Gonjiam', g:110000, i:130000 },
+    { k:'구리시', en:'Guri-si', g:70000, i:100000 },
+    { k:'군포시', en:'Gunpo-si', g:65000, i:85000 },
+    { k:'김포시 (신도시)', en:'Gimpo-si (new town)', g:55000, i:75000 },
+    { group:'남양주시', en:'Namyangju-si', items:[
+      { k:'덕소', en:'Deokso', g:80000, i:110000, book:'경기 남양주 덕소' },
+      { k:'별내, 다산', en:'Byeollae, Dasan', g:70000, i:100000, book:'경기 남양주 별내, 다산' },
+      { k:'수동, 조안', en:'Sudong, Joan', g:100000, i:130000, book:'경기 남양주 수동, 조안' },
+      { k:'진접, 화도', en:'Jinjeop, Hwado', g:90000, i:120000, book:'경기 남양주 진접, 화도' }
+    ]},
+    { k:'동두천시', en:'Dongducheon-si', g:90000, i:130000 },
+    { k:'부천시', en:'Bucheon-si', g:40000, i:70000 },
+    { k:'성남시 (분당 포함)', en:'Seongnam-si (incl. Bundang)', g:85000, i:100000 },
+    { k:'수원시', en:'Suwon-si', g:80000, i:90000 },
+    { k:'수원 광교', en:'Suwon Gwanggyo', g:85000, i:90000 },
+    { k:'수원 영통', en:'Suwon Yeongtong', g:85000, i:100000 },
+    { k:'시흥시 (목감 포함)', en:'Siheung-si (incl. Mokgam)', g:60000, i:70000 },
+    { k:'시흥 정왕동', en:'Siheung Jeongwang-dong', g:60000, i:70000 },
+    { k:'안산시', en:'Ansan-si', g:65000, i:75000 },
+    { k:'안산 건건동', en:'Ansan Geongeon-dong', g:70000, i:80000 },
+    { k:'안산 대부도', en:'Ansan Daebudo', g:80000, i:100000 },
+    { k:'안산 팔곡동', en:'Ansan Palgok-dong', g:70000, i:80000 },
+    { k:'안성시', en:'Anseong-si', g:120000, i:140000 },
+    { k:'안성 공도', en:'Anseong Gongdo', g:110000, i:130000 },
+    { k:'안양시', en:'Anyang-si', g:65000, i:85000 },
+    { k:'양주시', en:'Yangju-si', g:80000, i:110000 },
+    { k:'양평군', en:'Yangpyeong-gun', g:120000, i:150000 },
+    { k:'여주시', en:'Yeoju-si', g:120000, i:150000 },
+    { k:'연천군', en:'Yeoncheon-gun', g:110000, i:160000 },
+    { k:'오산시', en:'Osan-si', g:90000, i:110000 },
+    { group:'용인시', en:'Yongin-si', items:[
+      { k:'용인 기흥, 죽전, 동백, 수지', en:'Yongin Giheung, Jukjeon, Dongbaek, Suji', g:85000, i:100000, book:'경기 용인 기흥, 죽전, 동백, 수지' },
+      { k:'용인 남사', en:'Yongin Namsa', g:110000, i:130000, book:'경기 용인 남사' },
+      { k:'용인 양지, 모현', en:'Yongin Yangji, Mohyeon', g:100000, i:120000, book:'경기 용인 양지, 모현' },
+      { k:'용인 이동', en:'Yongin Idong', g:100000, i:130000, book:'경기 용인 이동' },
+      { k:'용인 처인구', en:'Yongin Cheoin-gu', g:90000, i:120000, book:'경기 용인 처인구' }
+    ]},
+    { k:'위례', en:'Wirye', g:85000, i:100000 },
+    { k:'의왕, 평촌', en:'Uiwang, Pyeongchon', g:65000, i:85000 },
+    { k:'의정부시', en:'Uijeongbu-si', g:70000, i:100000 },
+    { k:'이천시', en:'Icheon-si', g:110000, i:130000 },
+    { group:'인천광역시', en:'Incheon', items:[
+      { k:'강화', en:'Ganghwa', g:70000, i:100000, book:'인천 강화' },
+      { k:'검단, 계양', en:'Geomdan, Gyeyang', g:45000, i:70000, book:'인천 검단, 계양' },
+      { k:'인천 서구, 부평', en:'Incheon Seo-gu, Bupyeong', g:50000, i:70000, book:'인천 서구, 부평' },
+      { k:'연수동, 송도, 간석, 남동', en:'Yeonsu, Songdo, Ganseok, Namdong', g:60000, i:60000, book:'인천 연수동, 송도, 간석, 남동' },
+      { k:'청라', en:'Cheongna', g:50000, i:60000, book:'인천 청라' }
+    ]},
+    { k:'일산', en:'Ilsan', g:45000, i:75000 },
+    { k:'일산 탄현', en:'Ilsan Tanhyeon', g:50000, i:80000 },
+    { k:'일산 화정, 행신', en:'Ilsan Hwajeong, Haengsin', g:40000, i:75000 },
+    { k:'장호원', en:'Janghowon', g:120000, i:160000 },
+    { k:'청평', en:'Cheongpyeong', g:110000, i:150000 },
+    { group:'파주시', en:'Paju-si', items:[
+      { k:'파주 LCD', en:'Paju LCD', g:70000, i:95000, book:'경기 파주 LCD' },
+      { k:'파주 광탄', en:'Paju Gwangtan', g:80000, i:100000, book:'경기 파주 광탄' },
+      { k:'파주 금촌', en:'Paju Geumchon', g:65000, i:90000, book:'경기 파주 금촌' },
+      { k:'파주 문산', en:'Paju Munsan', g:75000, i:110000, book:'경기 파주 문산' },
+      { k:'파주 봉일천', en:'Paju Bongilcheon', g:70000, i:100000, book:'경기 파주 봉일천' },
+      { k:'파주 운정', en:'Paju Unjeong', g:60000, i:85000, book:'경기 파주 운정' }
+    ]},
+    { k:'평택시', en:'Pyeongtaek-si', g:120000, i:130000 },
+    { k:'포천시', en:'Pocheon-si', g:100000, i:130000 },
+    { k:'하남시', en:'Hanam-si', g:75000, i:100000 },
+    { group:'화성시', en:'Hwaseong-si', items:[
+      { k:'화성 동탄 1, 발안, 향남', en:'Hwaseong Dongtan 1, Balan, Hyangnam', g:90000, i:100000, book:'경기 화성 동탄 1, 발안, 향남' },
+      { k:'화성 동탄 2', en:'Hwaseong Dongtan 2', g:95000, i:110000, book:'경기 화성 동탄 2' },
+      { k:'화성 병점', en:'Hwaseong Byeongjeom', g:85000, i:100000, book:'경기 화성 병점' },
+      { k:'화성 봉담', en:'Hwaseong Bongdam', g:80000, i:95000, book:'경기 화성 봉담' },
+      { k:'화성 새솔동, 송산', en:'Hwaseong Saesol, Songsan', g:75000, i:85000, book:'경기 화성 새솔동, 송산' },
+      { k:'화성 제부도', en:'Hwaseong Jebudo', g:90000, i:110000, book:'경기 화성 제부도' },
+      { k:'화성시청', en:'Hwaseong City Hall', g:85000, i:90000, book:'경기 화성시청' }
+    ]}
+  ];
+  var fareTab = 'seoul';
+
+  function escHTML(s){
+    return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+  function fareWon(n){ return String(Math.round(Number(n) || 0)).replace(/\B(?=(\d{3})+(?!\d))/g, ',') + '원'; }
+  function fareClean(k){
+    return String(k).replace(/\[.*?\]/g, '').replace(/\s*\(.*?\)\s*/g, ' ').replace(/\s+/g, ' ').trim();
+  }
+  function fareBookLabel(row, prefix){
+    if(row.book) return row.book;
+    return prefix + ' ' + fareClean(row.k);
+  }
+  function fareRowHTML(row, prefix){
+    var book = fareBookLabel(row, prefix);
+    var name = escHTML(row.k), en = escHTML(row.en), b = escHTML(book);
+    var gText = fareWon(row.g), iText = fareWon(row.i);
+    var gCell = book === '김포공항'
+      ? '<span class="fare-price is-zero">' + gText + '</span>'
+      : '<button type="button" class="fare-price' + (row.g === 0 ? ' is-zero' : '') + '" data-fare-region="' + b + '" data-fare-airport="gimpo" aria-label="' + name + ' 김포공항 ' + gText + ' 예약하기">' + gText + '</button>';
+    var iCell = '<button type="button" class="fare-price' + (row.i === 0 ? ' is-zero' : '') + '" data-fare-region="' + b + '" data-fare-airport="icn" aria-label="' + name + ' 인천공항 ' + iText + ' 예약하기">' + iText + '</button>';
+    var bookCell = '<button type="button" class="fare-book" data-fare-region="' + b + '" data-fare-airport="icn" aria-label="' + name + ' 인천공항 예약">예약</button>';
+    return '<article class="fare-row">' +
+      '<p class="fare-name"><b>' + name + '</b> <span class="fare-en">(' + en + ')</span></p>' +
+      gCell + iCell + bookCell +
+      '</article>';
+  }
+  function fareGroupHTML(grp, idx){
+    var id = 'fare-grp-' + idx;
+    var sub = grp.items.map(function(it){ return fareRowHTML(it, '경기'); }).join('');
+    return '<div class="fare-group">' +
+      '<button type="button" class="fare-row fare-group-btn" aria-expanded="false" aria-controls="' + id + '">' +
+        '<span class="fare-name"><b>' + escHTML(grp.group) + '</b> <span class="fare-en">(' + escHTML(grp.en) + ')</span><small class="fare-group-hint">' + grp.items.length + '개 세부 지역 펼쳐보기</small></span>' +
+        '<span class="fare-dash">—</span><span class="fare-dash">—</span>' +
+        '<span class="fare-group-caret" aria-hidden="true"><svg class="ic"><use href="#i-chevron-down"/></svg></span>' +
+      '</button>' +
+      '<div class="fare-sub" id="' + id + '" hidden>' + sub + '</div>' +
+      '</div>';
+  }
+  function fareEntries(){
+    var list = [];
+    FARE_SEOUL.forEach(function(r){ list.push({ row:r, prefix:'서울', group:'' }); });
+    FARE_GYEONGGI.forEach(function(r){
+      if(r.group){
+        r.items.forEach(function(it){ list.push({ row:it, prefix:'경기', group:r.group }); });
+      } else {
+        list.push({ row:r, prefix:'경기', group:'' });
+      }
+    });
+    return list;
+  }
+  function renderFareSearch(q){
+    var box = $('#fare-search-results');
+    var empty = $('#fare-search-empty');
+    var emptyText = $('#fare-search-empty-text');
+    if(!box || !empty || !emptyText) return 0;
+    var nq = q.replace(/\s+/g, '').toLowerCase();
+    var matches = fareEntries().filter(function(e){
+      var hay = (e.row.k + ' ' + e.row.en + ' ' + e.group + ' ' + fareBookLabel(e.row, e.prefix)).replace(/\s+/g, '').toLowerCase();
+      return hay.indexOf(nq) !== -1;
+    });
+    if(!matches.length){
+      box.innerHTML = '';
+      emptyText.textContent = '‘' + q + '’에 해당하는 지역을 찾지 못했습니다. 표에 없는 지역은 전화(010-2315-6496) 또는 카카오톡으로 바로 안내해 드립니다.';
+      empty.hidden = false;
+    } else {
+      empty.hidden = true;
+      emptyText.textContent = '';
+      box.innerHTML = matches.map(function(e){ return fareRowHTML(e.row, e.prefix); }).join('');
+    }
+    return matches.length;
+  }
+  function showFareTab(name){
+    fareTab = name;
+    $$('.fare-tab').forEach(function(btn){
+      var on = btn.getAttribute('data-fare-tab') === name;
+      btn.classList.toggle('is-active', on);
+      btn.setAttribute('aria-selected', String(on));
+      btn.tabIndex = on ? 0 : -1;
+    });
+    ['seoul','gyeonggi','other'].forEach(function(k){
+      var p = $('#fare-panel-' + k);
+      if(p) p.hidden = (k !== name);
+    });
+    var sp = $('#fare-panel-search'), st = $('#fare-search-status');
+    if(sp) sp.hidden = true;
+    if(st) st.hidden = true;
+  }
+  function updateFareSearch(){
+    var input = $('#fare-search-input');
+    if(!input) return;
+    var q = input.value.trim();
+    var status = $('#fare-search-status');
+    if(!q){ showFareTab(fareTab); return; }
+    ['seoul','gyeonggi','other'].forEach(function(k){
+      var p = $('#fare-panel-' + k);
+      if(p) p.hidden = true;
+    });
+    var count = renderFareSearch(q);
+    $('#fare-panel-search').hidden = false;
+    status.hidden = false;
+    status.textContent = count
+      ? ('전체 지역에서 ‘' + q + '’ 검색 결과 ' + count + '곳입니다. 요금을 누르면 예약 화면에 구간이 입력됩니다.')
+      : ('‘' + q + '’ 검색 결과가 없습니다.');
+  }
+  function initFareTable(){
+    var seoulBox = $('#fare-panel-seoul'), gyeonggiBox = $('#fare-panel-gyeonggi');
+    if(!seoulBox || !gyeonggiBox) return;
+    seoulBox.innerHTML = FARE_SEOUL.map(function(r){ return fareRowHTML(r, '서울'); }).join('');
+    gyeonggiBox.innerHTML = FARE_GYEONGGI.map(function(r, idx){
+      return r.group ? fareGroupHTML(r, idx) : fareRowHTML(r, '경기');
+    }).join('');
+    $$('.fare-tab').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        var inp = $('#fare-search-input');
+        if(inp && inp.value.trim()) inp.value = '';
+        showFareTab(btn.getAttribute('data-fare-tab'));
+      });
+    });
+    var tabs = $('.fare-tabs');
+    if(tabs){
+      tabs.addEventListener('keydown', function(e){
+        if(e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+        var list = $$('.fare-tab');
+        var cur = list.indexOf(document.activeElement);
+        if(cur < 0) return;
+        e.preventDefault();
+        var next = list[(cur + (e.key === 'ArrowRight' ? 1 : list.length - 1)) % list.length];
+        if(next) next.focus();
+        if(next) next.click();
+      });
+    }
+    var searchInput = $('#fare-search-input');
+    if(searchInput) searchInput.addEventListener('input', updateFareSearch);
+    showFareTab('seoul');
+  }
+
+  /* ---------- Toast ---------- */
+  function toast(msg){
+    var el = $('#toast');
+    el.textContent = msg;
+    el.classList.add('is-show');
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ el.classList.remove('is-show'); }, 2600);
+  }
+
+  /* ---------- Summary markup ---------- */
+  var SUMMARY_ROWS = [
+    ['name', '예약자'], ['phone', '연락처'], ['service', '서비스'], ['schedule', '일정'],
+    ['from', '출발지'], ['to', '도착지'], ['flight', '비행 편명/터미널'], ['vehicle', '차량'],
+    ['people', '인원'], ['luggage', '수하물'], ['note', '추가 요청사항']
+  ];
+  function summaryInnerHTML(){
+    var rows = SUMMARY_ROWS.map(function(r){
+      return '<div data-sum-row="' + r[0] + '"><dt>' + r[1] + '</dt><dd data-sum="' + r[0] + '">-</dd></div>';
+    }).join('');
+    return '<dl class="summary-list">' + rows + '</dl>' +
+      '<div class="summary-total"><span>총 탑승 인원</span><strong data-sum="total">총 1명 · 수하물 2개</strong></div>' +
+      '<p class="summary-note">요금은 상담 후 확정되는 정찰제입니다. 접수 후 확정 요금과 배차를 안내드립니다.</p>';
+  }
+  $$('.summary-body').forEach(function(el){ el.innerHTML = summaryInnerHTML(); });
+
+  /* ---------- State sync ---------- */
+  function syncState(){
+    state.name = els.name.value;
+    state.phone = els.phone.value;
+    state.date = els.date.value;
+    state.time = els.time.value;
+    state.from = els.from.value;
+    state.to = els.to.value;
+    state.flight = els.flight.value;
+    state.note = els.note.value;
+    var svc = form.querySelector('input[name="service"]:checked');
+    state.service = svc ? svc.value : '';
+    var veh = form.querySelector('input[name="vehicle"]:checked');
+    state.vehicle = veh ? veh.value : '';
+  }
+
+  function applyStateToDOM(){
+    els.name.value = state.name || '';
+    els.phone.value = state.phone || '';
+    els.date.value = state.date || '';
+    els.time.value = state.time || '';
+    els.from.value = state.from || '';
+    els.to.value = state.to || '';
+    els.flight.value = state.flight || '';
+    els.note.value = state.note || '';
+    if(SERVICES[state.service]){
+      var svc = form.querySelector('input[name="service"][value="' + state.service + '"]');
+      if(svc) svc.checked = true;
+    } else {
+      state.service = '';
+    }
+    if(!VEHICLES[state.vehicle]) state.vehicle = 'carnival';
+    var veh = form.querySelector('input[name="vehicle"][value="' + state.vehicle + '"]');
+    if(veh) veh.checked = true;
+    state.adults = clampInt(state.adults, 1, 15, 1);
+    state.children = clampInt(state.children, 0, 15, 0);
+    state.luggage = clampInt(state.luggage, 0, 20, 2);
+    state.step = clampInt(state.step, 0, 3, 0);
+  }
+
+  function saveDraft(){
+    try{ sessionStorage.setItem(DRAFT_KEY, JSON.stringify(state)); }catch(e){}
+  }
+  function loadDraft(){
+    try{
+      var raw = sessionStorage.getItem(DRAFT_KEY);
+      if(!raw) return;
+      var d = JSON.parse(raw);
+      if(!d || typeof d !== 'object') return;
+      ['step','name','phone','service','date','time','from','to','flight','vehicle','adults','children','luggage','note'].forEach(function(k){
+        if(d[k] !== undefined && d[k] !== null) state[k] = d[k];
+      });
+    }catch(e){}
+  }
+
+  /* ---------- Errors ---------- */
+  function showError(id, msg){
+    var err = $('#err-' + id);
+    if(err){ err.textContent = msg; err.hidden = false; }
+    var field = err ? err.closest('.field') : null;
+    if(field) field.classList.add('has-error');
+    var input = $('#' + id);
+    if(input) input.setAttribute('aria-invalid', 'true');
+  }
+  function clearError(id){
+    var err = $('#err-' + id);
+    if(err){ err.hidden = true; err.textContent = ''; }
+    var field = err ? err.closest('.field') : null;
+    if(field) field.classList.remove('has-error');
+    var input = $('#' + id);
+    if(input) input.removeAttribute('aria-invalid');
+  }
+  function clearAllErrors(){
+    ['name','phone','service','date','time','from','to','vehicle'].forEach(clearError);
+  }
+
+  function checkName(){
+    var v = els.name.value.trim();
+    if(!v){ showError('name', '성함을 입력해 주세요.'); return false; }
+    if(v.length > 20){ showError('name', '성함은 20자 이내로 입력해 주세요.'); return false; }
+    clearError('name'); return true;
+  }
+  function checkPhone(){
+    var raw = els.phone.value.trim();
+    var d = digits(raw);
+    if(!raw){ showError('phone', '연락처를 입력해 주세요.'); return false; }
+    if(!/^0\d{8,10}$/.test(d)){ showError('phone', '연락처를 정확히 입력해 주세요. (예: 010-1234-5678)'); return false; }
+    clearError('phone'); return true;
+  }
+  function checkService(){
+    if(!form.querySelector('input[name="service"]:checked')){ showError('service', '서비스 유형을 선택해 주세요.'); return false; }
+    clearError('service'); return true;
+  }
+  function checkDate(){
+    var v = els.date.value;
+    if(!v){ showError('date', '이용 날짜를 선택해 주세요.'); return false; }
+    if(v < todayStr()){ showError('date', '오늘 이후 날짜를 선택해 주세요.'); return false; }
+    clearError('date'); return true;
+  }
+  function checkTime(){
+    if(!els.time.value){ showError('time', '이용 시간을 선택해 주세요.'); return false; }
+    clearError('time'); return true;
+  }
+  function checkFrom(){
+    if(!els.from.value.trim()){ showError('from', '출발지를 입력해 주세요.'); return false; }
+    clearError('from'); return true;
+  }
+  function checkTo(){
+    var to = els.to.value.trim(), from = els.from.value.trim();
+    if(!to){ showError('to', '도착지를 입력해 주세요.'); return false; }
+    if(from && norm(from) === norm(to)){ showError('to', '출발지와 도착지를 다르게 입력해 주세요.'); return false; }
+    clearError('to'); return true;
+  }
+  function checkVehicle(){
+    if(!form.querySelector('input[name="vehicle"]:checked')){ showError('vehicle', '차량을 선택해 주세요.'); return false; }
+    clearError('vehicle'); return true;
+  }
+  function checkCapacity(){
+    var veh = VEHICLES[state.vehicle];
+    var total = state.adults + state.children;
+    if(veh && total > veh.seats){
+      var hint = $('#capacity-hint');
+      hint.hidden = false;
+      hint.classList.add('is-warn');
+      hint.textContent = '선택하신 ' + veh.name + '는 최대 ' + veh.seats + '인승입니다. 인원을 줄이거나 쏠라티를 선택해 주세요.';
+      return false;
+    }
+    updateCapacityHint();
+    return true;
+  }
+  function updateCapacityHint(){
+    var hint = $('#capacity-hint');
+    var veh = VEHICLES[state.vehicle];
+    if(!hint || !veh) return;
+    var total = state.adults + state.children;
+    if(total > veh.seats){
+      hint.classList.add('is-warn');
+      hint.textContent = '선택하신 ' + veh.name + '는 최대 ' + veh.seats + '인승입니다. 인원을 줄이거나 쏠라티를 선택해 주세요.';
+    } else {
+      hint.classList.remove('is-warn');
+      hint.textContent = '6인 이상 탑승 시 차량과 짐에 따라 추가 요금이 발생할 수 있습니다. 정확한 요금은 상담 시 안내드립니다.';
+    }
+  }
+
+  function validateStep(step){
+    var ok = true;
+    if(step === 0){
+      if(!checkName()) ok = false;
+      if(!checkPhone()) ok = false;
+    } else if(step === 1){
+      if(!checkService()) ok = false;
+      if(!checkDate()) ok = false;
+      if(!checkTime()) ok = false;
+    } else if(step === 2){
+      if(!checkFrom()) ok = false;
+      if(!checkTo()) ok = false;
+    } else if(step === 3){
+      if(!checkVehicle()) ok = false;
+      if(!checkCapacity()) ok = false;
+    }
+    return ok;
+  }
+
+  function focusFirstInvalid(panel){
+    if(!panel) return;
+    var target = panel.querySelector('.has-error input, .has-error textarea, .has-error button');
+    if(!target) target = panel.querySelector('input:not([type="hidden"]), textarea');
+    if(target){
+      try{ target.focus({preventScroll:false}); }catch(e){ target.focus(); }
+    }
+  }
+
+  /* ---------- Summary updates ---------- */
+  function updateSummary(){
+    var name = els.name.value.trim();
+    var phone = els.phone.value.trim();
+    var svc = SERVICES[state.service];
+    var veh = VEHICLES[state.vehicle];
+    var dateStr = state.date ? fmtDate(state.date) : '';
+    var timeStr = state.time ? fmtTime(state.time) : '';
+    var sched = [dateStr, timeStr].filter(Boolean).join(' ');
+    var total = state.adults + state.children;
+
+    var rows = {
+      name:     { text: name,              empty: '미입력' },
+      phone:    { text: phone,             empty: '미입력' },
+      service:  { text: svc ? svc.name : '', empty: '미선택' },
+      schedule: { text: sched,             empty: '미선택' },
+      from:     { text: els.from.value.trim(),  empty: '미입력' },
+      to:       { text: els.to.value.trim(),    empty: '미입력' },
+      flight:   { text: els.flight.value.trim(), empty: '미입력' },
+      vehicle:  { text: veh ? (veh.name + ' · 최대 ' + veh.seats + '인승') : '', empty: '미선택' },
+      people:   { text: '성인 ' + state.adults + '명 · 소아 ' + state.children + '명', empty: '' },
+      luggage:  { text: state.luggage + '개', empty: '' },
+      note:     { text: els.note.value.trim(), empty: '' }
+    };
+
+    Object.keys(rows).forEach(function(key){
+      var r = rows[key];
+      $$('[data-sum="' + key + '"]').forEach(function(el){
+        var isEmpty = !r.text;
+        el.textContent = isEmpty ? r.empty : r.text;
+        el.classList.toggle('is-empty', isEmpty);
+      });
+      if(key === 'note'){
+        $$('[data-sum-row="note"]').forEach(function(row){ row.hidden = !r.text; });
+      }
+    });
+
+    $$('[data-sum="total"]').forEach(function(el){
+      el.textContent = '총 ' + total + '명 · 수하물 ' + state.luggage + '개';
+    });
+
+    var line = $('#sum-mobile-line');
+    if(line){
+      var parts = [];
+      if(svc) parts.push(svc.name);
+      if(dateStr) parts.push(dateStr.replace(/^\d{4}년 /, '') + (timeStr ? ' ' + timeStr : ''));
+      if(veh && (svc || dateStr || els.from.value.trim())) parts.push(veh.name);
+      line.textContent = parts.length ? parts.join(' · ') : '입력하면 실시간으로 업데이트됩니다';
+    }
+  }
+
+  /* ---------- Stepper ---------- */
+  function stepDone(i){
+    var d = digits(els.phone.value);
+    if(i === 0){
+      var nm = els.name.value.trim();
+      return nm.length > 0 && nm.length <= 20 && /^0\d{8,10}$/.test(d);
+    }
+    if(i === 1){
+      return !!state.service && !!els.date.value && els.date.value >= todayStr() && !!els.time.value;
+    }
+    if(i === 2){
+      var f = els.from.value.trim(), t = els.to.value.trim();
+      return !!f && !!t && norm(f) !== norm(t);
+    }
+    if(i === 3){
+      var veh = VEHICLES[state.vehicle];
+      return !!veh && state.adults >= 1 && (state.adults + state.children) <= veh.seats;
+    }
+    return false;
+  }
+  function updateStepper(){
+    stepBtns.forEach(function(btn, i){
+      btn.classList.toggle('is-current', i === state.step);
+      btn.classList.toggle('is-done', i !== state.step && stepDone(i));
+      if(i === state.step) btn.setAttribute('aria-current', 'step');
+      else btn.removeAttribute('aria-current');
+      btn.closest('li').classList.toggle('is-done', i !== state.step && stepDone(i));
+    });
+    stepPanels.forEach(function(p, i){ p.hidden = (i !== state.step); });
+    $('#btn-prev').hidden = (state.step === 0);
+    $('#btn-next').hidden = (state.step === 3);
+    $('#btn-submit').hidden = (state.step !== 3);
+    $$('[data-sum="stepbadge"]').forEach(function(el){ el.textContent = 'Step ' + (state.step + 1) + '/4'; });
+  }
+
+  function goStep(i, opts){
+    opts = opts || {};
+    state.step = Math.max(0, Math.min(3, i));
+    updateStepper();
+    updateSummary();
+    saveDraft();
+    if(opts.scroll){
+      var card = $('#booking-form');
+      var y = card.getBoundingClientRect().top + window.pageYOffset - 76;
+      window.scrollTo({ top: Math.max(0, y), behavior: prefersReduced() ? 'auto' : 'smooth' });
+    }
+    if(opts.focus){
+      setTimeout(function(){
+        var panel = stepPanels[state.step];
+        var bad = panel.querySelector('.has-error input, .has-error textarea');
+        var any = panel.querySelector('input:not([type="hidden"]), textarea');
+        var target = bad || any;
+        if(target){
+          try{ target.focus({preventScroll:true}); }catch(e){ target.focus(); }
+        }
+      }, opts.scroll ? 280 : 40);
+    }
+  }
+
+  /* ---------- Counters ---------- */
+  function updateCounters(){
+    $('#cnt-adults').textContent = String(state.adults);
+    $('#cnt-children').textContent = String(state.children);
+    $('#cnt-luggage').textContent = String(state.luggage);
+    $$('.cnt-btn').forEach(function(btn){
+      var key = btn.getAttribute('data-counter');
+      var delta = Number(btn.getAttribute('data-delta'));
+      if(key === 'adults'){
+        btn.disabled = delta < 0 ? state.adults <= 1 : state.adults >= 15;
+      } else if(key === 'children'){
+        btn.disabled = delta < 0 ? state.children <= 0 : state.children >= 15;
+      } else if(key === 'luggage'){
+        btn.disabled = delta < 0 ? state.luggage <= 0 : state.luggage >= 20;
+      }
+    });
+    updateCapacityHint();
+  }
+
+  /* ---------- Copy ---------- */
+  function copyText(text){
+    /* Selection-based copy runs synchronously inside the tap gesture, so it works
+       on desktop browsers and inside Android/iOS webviews alike. If the device
+       still blocks it, the reservation text is shown as selectable plain text. */
+    return Promise.resolve(legacyCopy(text));
+  }
+  function legacyCopy(text){
+    var prev = document.activeElement;
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.cssText = 'position:fixed;top:0;left:-9999px;opacity:0;';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      ta.setSelectionRange(0, ta.value.length);
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      if(prev && prev.focus){ try{ prev.focus({preventScroll:true}); }catch(e2){} }
+      return !!ok;
+    }catch(e){ return false; }
+  }
+  function selectContents(el){
+    try{
+      var range = document.createRange();
+      range.selectNodeContents(el);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+    }catch(e){}
+  }
+  function flashCopyButton(btn, ok, defaultLabel){
+    if(!btn) return;
+    var label = btn.querySelector('span');
+    var use = btn.querySelector('use');
+    var oldHref = use ? use.getAttribute('href') : '';
+    if(ok){
+      if(label) label.textContent = '복사되었습니다';
+      if(use) use.setAttribute('href', '#i-check');
+      clearTimeout(btn._copyTimer);
+      btn._copyTimer = setTimeout(function(){
+        if(label) label.textContent = defaultLabel;
+        if(use) use.setAttribute('href', oldHref || '#i-copy');
+      }, 2200);
+    } else if(label){
+      label.textContent = defaultLabel;
+    }
+  }
+
+  function copyKakaoId(btn){
+    var defaultLabel = btn.getAttribute('data-copy-label') || '복사';
+    copyText(KAKAO_ID).then(function(ok){
+      flashCopyButton(btn, ok, defaultLabel);
+      if(ok){
+        toast('카카오톡 ID ' + KAKAO_ID + '가 복사되었습니다.');
+      } else {
+        var scope = btn.closest('.footer-kakao-backup, .sheet, .footer-col') || document;
+        var idEl = scope.querySelector('.footer-kakao-value');
+        if(idEl) selectContents(idEl);
+        toast('자동 복사가 되지 않았습니다. ID ' + KAKAO_ID + '를 길게 눌러 복사해 주세요.');
+      }
+    });
+  }
+
+  /* ---------- Text builders ---------- */
+  function buildBookingText(){
+    var svc = SERVICES[state.service];
+    var veh = VEHICLES[state.vehicle] || VEHICLES.carnival;
+    var total = state.adults + state.children;
+    var lines = [];
+    lines.push('[동행콜밴 예약 요청]');
+    lines.push('');
+    lines.push('■ 예약자 정보');
+    lines.push('· 성함: ' + (els.name.value.trim() || '-'));
+    lines.push('· 연락처: ' + (els.phone.value.trim() || '-'));
+    lines.push('');
+    lines.push('■ 서비스 및 일정');
+    lines.push('· 서비스 유형: ' + (svc ? svc.name : '-'));
+    lines.push('· 이용 날짜: ' + (fmtDate(state.date) || '-'));
+    lines.push('· 이용 시간: ' + (fmtTime(state.time) || '-'));
+    lines.push('');
+    lines.push('■ 구간 정보');
+    lines.push('· 출발지: ' + (els.from.value.trim() || '-'));
+    lines.push('· 도착지: ' + (els.to.value.trim() || '-'));
+    if(els.flight.value.trim()) lines.push('· 비행 편명/터미널: ' + els.flight.value.trim());
+    lines.push('');
+    lines.push('■ 차량 및 인원');
+    lines.push('· 차량: ' + veh.name + ' (최대 ' + veh.seats + '인승)');
+    lines.push('· 인원: 성인 ' + state.adults + '명, 소아 ' + state.children + '명 (총 ' + total + '명)');
+    lines.push('· 수하물: ' + state.luggage + '개');
+    if(els.note.value.trim()){
+      lines.push('');
+      lines.push('■ 추가 요청사항');
+      lines.push(els.note.value.trim());
+    }
+    lines.push('');
+    lines.push('위 내용으로 예약 가능 여부와 확정 요금을 안내해 주세요.');
+    lines.push('감사합니다.');
+    return lines.join('\n');
+  }
+  /* ---------- Sheets ---------- */
+  function openSheet(wrap){
+    if(!wrap) return;
+    lastFocus = document.activeElement;
+    wrap.hidden = false;
+    document.body.style.overflow = 'hidden';
+    var sheet = wrap.querySelector('.sheet');
+    setTimeout(function(){
+      if(sheet){ try{ sheet.focus({preventScroll:true}); }catch(e){ sheet.focus(); } }
+    }, 30);
+  }
+  function closeSheet(wrap){
+    if(!wrap) return;
+    wrap.hidden = true;
+    if($$('.sheet-wrap').every(function(w){ return w.hidden; })) document.body.style.overflow = '';
+    if(lastFocus && lastFocus.focus){
+      try{ lastFocus.focus({preventScroll:true}); }catch(e){}
+    }
+  }
+  function openConfirmSheet(text){
+    $('#confirm-text').textContent = text;
+    var status = $('#copy-status');
+    var statusText = $('#copy-status-text');
+    status.className = 'copy-status';
+    statusText.textContent = '클립보드에 복사하는 중입니다…';
+    openSheet($('#confirm-sheet'));
+    copyText(text).then(function(ok){
+      if(ok){
+        status.className = 'copy-status ok';
+        statusText.textContent = '예약 내용이 클립보드에 복사되었습니다. 아래 버튼으로 오픈채팅을 열어 붙여넣어 전송해 주세요.';
+        flashCopyButton($('#confirm-copy'), true, '예약 내용 다시 복사');
+      } else {
+        status.className = 'copy-status warn';
+        statusText.textContent = '자동 복사가 되지 않았습니다. 아래 내용을 길게 눌러 선택한 뒤 복사해 주세요.';
+        selectContents($('#confirm-text'));
+      }
+    });
+  }
+
+  /* ---------- Submit ---------- */
+  function submitBooking(){
+    var firstInvalid = -1;
+    for(var s = 0; s < 4; s++){
+      var ok = validateStep(s);
+      if(!ok && firstInvalid < 0) firstInvalid = s;
+    }
+    if(firstInvalid >= 0){
+      if(state.step !== firstInvalid){
+        goStep(firstInvalid, { scroll:true, focus:false });
+        setTimeout(function(){ focusFirstInvalid(stepPanels[firstInvalid]); }, 300);
+      } else {
+        focusFirstInvalid(stepPanels[firstInvalid]);
+      }
+      toast('필수 항목을 확인해 주세요.');
+      return;
+    }
+    var text = buildBookingText();
+    openConfirmSheet(text);
+  }
+
+  /* ---------- Views ---------- */
+  function switchView(view){
+    view = (view === 'booking') ? 'booking' : 'home';
+    if(view === currentView){
+      window.scrollTo({ top:0, behavior: prefersReduced() ? 'auto' : 'smooth' });
+      return;
+    }
+    currentView = view;
+    document.body.setAttribute('data-view', view);
+    $('#view-home').hidden = (view !== 'home');
+    $('#view-booking').hidden = (view !== 'booking');
+    $('#tab-home').classList.toggle('is-active', view === 'home');
+    $('#tab-booking').classList.toggle('is-active', view === 'booking');
+    if(view === 'home'){ $('#tab-home').setAttribute('aria-current', 'page'); $('#tab-booking').removeAttribute('aria-current'); }
+    else { $('#tab-booking').setAttribute('aria-current', 'page'); $('#tab-home').removeAttribute('aria-current'); }
+    var label = $('#bb-book-label');
+    var iconUse = $('#bb-book-icon use');
+    if(view === 'booking'){
+      label.textContent = '예약 보내기';
+      if(iconUse) iconUse.setAttribute('href', '#i-chat');
+    } else {
+      label.textContent = '온라인 예약';
+      if(iconUse) iconUse.setAttribute('href', '#i-calendar');
+    }
+    window.scrollTo({ top:0, behavior:'auto' });
+    if(view === 'booking'){ updateSummary(); updateStepper(); }
+  }
+
+  /* ---------- Form events ---------- */
+  function onFormChanged(e){
+    var t = e.target;
+    if(t === els.phone && e.type === 'input'){
+      var fp = formatPhone(t.value);
+      if(fp !== t.value) t.value = fp;
+    }
+    syncState();
+    if(t.id === 'f-name') clearError('name');
+    else if(t.id === 'f-phone') clearError('phone');
+    else if(t.name === 'service') clearError('service');
+    else if(t.name === 'vehicle') clearError('vehicle');
+    else if(t.id === 'f-date') clearError('date');
+    else if(t.id === 'f-time') clearError('time');
+    else if(t.id === 'f-from'){ clearError('from'); clearError('to'); }
+    else if(t.id === 'f-to') clearError('to');
+    updateSummary();
+    updateStepper();
+    updateCounters();
+    saveDraft();
+  }
+  form.addEventListener('input', onFormChanged);
+  form.addEventListener('change', onFormChanged);
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    syncState();
+    submitBooking();
+  });
+
+  $('#btn-next').addEventListener('click', function(){
+    syncState();
+    if(validateStep(state.step)){
+      goStep(state.step + 1, { scroll:true, focus:true });
+    } else {
+      focusFirstInvalid(stepPanels[state.step]);
+      updateStepper();
+      toast('필수 항목을 확인해 주세요.');
+    }
+  });
+  $('#btn-prev').addEventListener('click', function(){
+    goStep(state.step - 1, { scroll:true, focus:true });
+  });
+
+  stepBtns.forEach(function(btn, i){
+    btn.addEventListener('click', function(){
+      if(i === state.step) return;
+      syncState();
+      if(i < state.step){ goStep(i, { scroll:true, focus:true }); return; }
+      for(var s = state.step; s < i; s++){
+        if(!validateStep(s)){
+          if(s === state.step){ focusFirstInvalid(stepPanels[s]); updateStepper(); toast('필수 항목을 확인해 주세요.'); }
+          else goStep(s, { scroll:true, focus:false });
+          return;
+        }
+      }
+      goStep(i, { scroll:true, focus:true });
+    });
+  });
+
+  $$('.cnt-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var key = btn.getAttribute('data-counter');
+      var delta = Number(btn.getAttribute('data-delta'));
+      var min = key === 'adults' ? 1 : 0;
+      var max = key === 'luggage' ? 20 : 15;
+      state[key] = Math.max(min, Math.min(max, state[key] + delta));
+      updateCounters();
+      updateSummary();
+      updateStepper();
+      saveDraft();
+    });
+  });
+
+  $('#swap-route').addEventListener('click', function(){
+    var a = els.from.value;
+    els.from.value = els.to.value;
+    els.to.value = a;
+    syncState();
+    clearError('from');
+    clearError('to');
+    updateSummary();
+    updateStepper();
+    saveDraft();
+    toast('출발지와 도착지를 바꿨습니다.');
+  });
+
+  /* ---------- FAQ ---------- */
+  $$('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var isOpen = btn.getAttribute('aria-expanded') === 'true';
+      $$('.faq-item').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('is-open');
+          var q = other.querySelector('.faq-q');
+          if(q) q.setAttribute('aria-expanded', 'false');
+        }
+      });
+      item.classList.toggle('is-open', !isOpen);
+      btn.setAttribute('aria-expanded', String(!isOpen));
+    });
+  });
+
+  /* ---------- Mobile summary toggle ---------- */
+  $('#sum-mobile-toggle').addEventListener('click', function(){
+    var card = $('#summary-mobile');
+    var open = !card.classList.contains('is-open');
+    card.classList.toggle('is-open', open);
+    this.setAttribute('aria-expanded', String(open));
+  });
+
+  /* ---------- Global click delegation ---------- */
+  document.addEventListener('click', function(e){
+    var closeEl = e.target.closest('[data-close-sheet]');
+    if(closeEl){
+      closeSheet(closeEl.closest('.sheet-wrap'));
+      return;
+    }
+    var copyIdEl = e.target.closest('[data-copy-kakao-id]');
+    if(copyIdEl){
+      e.preventDefault();
+      copyKakaoId(copyIdEl);
+      return;
+    }
+    var gotoEl = e.target.closest('[data-goto]');
+    if(gotoEl){
+      e.preventDefault();
+      var target = gotoEl.getAttribute('data-goto');
+      var svc = gotoEl.getAttribute('data-service');
+      if(target === 'booking' && svc && SERVICES[svc]){
+        var radio = form.querySelector('input[name="service"][value="' + svc + '"]');
+        if(radio && !state.service) radio.checked = true;
+        syncState();
+        clearError('service');
+        updateSummary();
+        updateStepper();
+      }
+      switchView(target);
+      return;
+    }
+    var pickEl = e.target.closest('[data-pick-vehicle]');
+    if(pickEl){
+      var v = pickEl.getAttribute('data-pick-vehicle');
+      if(VEHICLES[v]){
+        var vRadio = form.querySelector('input[name="vehicle"][value="' + v + '"]');
+        if(vRadio) vRadio.checked = true;
+        syncState();
+        updateSummary();
+        updateStepper();
+        updateCounters();
+        saveDraft();
+        switchView('booking');
+        toast(VEHICLES[v].name + ' 차량이 선택되었습니다.');
+      }
+      return;
+    }
+    var routeEl = e.target.closest('.route-go');
+    if(routeEl){
+      els.from.value = routeEl.getAttribute('data-from') || '';
+      els.to.value = routeEl.getAttribute('data-to') || '';
+      syncState();
+      clearError('from');
+      clearError('to');
+      goStep(0);
+      updateSummary();
+      updateStepper();
+      saveDraft();
+      switchView('booking');
+      toast('선택하신 코스가 구간 정보에 입력되었습니다.');
+      return;
+    }
+    var fareGroupEl = e.target.closest('.fare-group-btn');
+    if(fareGroupEl){
+      var subEl = document.getElementById(fareGroupEl.getAttribute('aria-controls'));
+      var open = fareGroupEl.getAttribute('aria-expanded') !== 'true';
+      fareGroupEl.setAttribute('aria-expanded', String(open));
+      if(subEl) subEl.hidden = !open;
+      var hint = fareGroupEl.querySelector('.fare-group-hint');
+      if(hint && subEl){
+        hint.textContent = subEl.children.length + '개 세부 지역 ' + (open ? '접기' : '펼쳐보기');
+      }
+      return;
+    }
+    var fareEl = e.target.closest('[data-fare-region]');
+    if(fareEl){
+      var region = fareEl.getAttribute('data-fare-region') || '';
+      var isGimpo = fareEl.getAttribute('data-fare-airport') === 'gimpo';
+      var airport = isGimpo ? '김포공항' : '인천공항 제1·2터미널';
+      var airportShort = isGimpo ? '김포공항' : '인천공항';
+      els.from.value = region;
+      els.to.value = airport;
+      var fareSvc = form.querySelector('input[name="service"][value="airport"]');
+      if(fareSvc && !state.service) fareSvc.checked = true;
+      syncState();
+      clearError('from');
+      clearError('to');
+      clearError('service');
+      goStep(0);
+      updateSummary();
+      updateStepper();
+      saveDraft();
+      switchView('booking');
+      toast(region + ' → ' + airportShort + ' 경로가 예약 화면에 입력되었습니다.');
+      return;
+    }
+  });
+
+  /* ---------- Top tabs / bottom bar ---------- */
+  $('#tab-home').addEventListener('click', function(){ switchView('home'); });
+  $('#tab-booking').addEventListener('click', function(){ switchView('booking'); });
+  $('#bb-book').addEventListener('click', function(){
+    if(currentView === 'booking'){ syncState(); submitBooking(); }
+    else switchView('booking');
+  });
+
+  /* ---------- Copy box: tap to select all (long-press to copy) ---------- */
+  $$('.copy-box').forEach(function(box){
+    box.addEventListener('click', function(){
+      var pre = box.querySelector('pre');
+      if(pre) selectContents(pre);
+    });
+  });
+
+  /* ---------- Sheet copy buttons ---------- */
+  $('#confirm-copy').addEventListener('click', function(){
+    var text = $('#confirm-text').textContent;
+    var btn = this;
+    var status = $('#copy-status');
+    var statusText = $('#copy-status-text');
+    copyText(text).then(function(ok){
+      flashCopyButton(btn, ok, '예약 내용 다시 복사');
+      if(ok){
+        status.className = 'copy-status ok';
+        statusText.textContent = '예약 내용이 클립보드에 복사되었습니다. 아래 버튼으로 오픈채팅을 열어 붙여넣어 전송해 주세요.';
+      } else {
+        status.className = 'copy-status warn';
+        statusText.textContent = '자동 복사가 되지 않았습니다. 아래 내용을 길게 눌러 선택한 뒤 복사해 주세요.';
+        selectContents($('#confirm-text'));
+      }
+    });
+  });
+
+  /* ---------- Keyboard: Esc & focus trap ---------- */  document.addEventListener('keydown', function(e){
+    var open = null;
+    $$('.sheet-wrap').forEach(function(w){ if(!w.hidden) open = w; });
+    if(!open) return;
+    if(e.key === 'Escape' || e.key === 'Esc'){
+      closeSheet(open);
+      return;
+    }
+    if(e.key === 'Tab'){
+      var items = $$('a[href], button:not([disabled]), textarea, input, [tabindex]:not([tabindex="-1"])', open).filter(function(el){
+        return el.offsetParent !== null;
+      });
+      if(!items.length) return;
+      var first = items[0], last = items[items.length - 1];
+      if(e.shiftKey && (document.activeElement === first || document.activeElement === open.querySelector('.sheet'))){
+        e.preventDefault(); last.focus();
+      } else if(!e.shiftKey && document.activeElement === last){
+        e.preventDefault(); first.focus();
+      }
+    }
+  });
+
+  /* ---------- Init ---------- */
+  (function init(){
+    try{
+      els.date.min = todayStr();
+    }catch(e){}
+    loadDraft();
+    applyStateToDOM();
+    syncState();
+    updateCounters();
+    updateStepper();
+    updateSummary();
+    initFareTable();
+    document.body.setAttribute('data-view', 'home');
+  })();
+
+})();
+</script>
+</body>
+</html>
