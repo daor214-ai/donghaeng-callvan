@@ -1812,7 +1812,8 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
   var KAKAO_ID = 'lin8105';
   /* LINE / WeChat: 전화번호만으로 채팅방을 여는 공식 웹 링크가 없어
      '전화번호 복사 + 친구 추가(전화번호 검색)' 방식으로 연결한다.
-     나중에 공식 ID를 받으면 아래 상수만 채우면 버튼이 ID 링크로 전환된다. */
+     나중에 공식 ID(또는 QR)를 받으면 아래 상수에 기록하고, 해당 버튼을
+     https://line.me/... 같은 <a href> 링크 버튼으로 바꿔 연결한다. */
   var LINE_ID = '';
   var WECHAT_ID = '';
   var SERVICES = {
@@ -2176,6 +2177,7 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
     "예약 보내기": "Send Booking",
     "오늘 이후 날짜를 선택해 주세요.": "Please choose a date from today onward.",
     "요금은 상담 후 확정되는 정찰제입니다. 예약금 없이 기사님께 현장에서 카드 또는 현금으로 결제합니다.": "Fares are fixed after consultation. No deposit — pay the driver on site by card or cash.",
+    "이메일 앱이 열리지 않으면 예약 내용을 복사해 {email}로 보내주세요.": "If your email app doesn't open, copy the booking summary and email it to {email}.",
     "이용 날짜를 선택해 주세요.": "Please choose a date.",
     "이용 시간을 선택해 주세요.": "Please choose a time.",
     "자동 복사가 되지 않았습니다. ID {id}를 길게 눌러 복사해 주세요.": "Automatic copy failed. Press and hold the ID {id} to copy it.",
@@ -2515,6 +2517,7 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
     "예약 보내기": "予約を送る",
     "오늘 이후 날짜를 선택해 주세요.": "本日以降の日付を選択してください。",
     "요금은 상담 후 확정되는 정찰제입니다. 예약금 없이 기사님께 현장에서 카드 또는 현금으로 결제합니다.": "料金はご相談後に確定する定額制です。予約金なし、当日ドライバーにカードまたは現金でお支払いください。",
+    "이메일 앱이 열리지 않으면 예약 내용을 복사해 {email}로 보내주세요.": "メールアプリが開かない場合は、予約内容をコピーして {email} までお送りください。",
     "이용 날짜를 선택해 주세요.": "ご利用日を選択してください。",
     "이용 시간을 선택해 주세요.": "ご利用時間を選択してください。",
     "자동 복사가 되지 않았습니다. ID {id}를 길게 눌러 복사해 주세요.": "自動コピーできませんでした。ID {id} を長押ししてコピーしてください。",
@@ -2854,6 +2857,7 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
     "예약 보내기": "发送预约",
     "오늘 이후 날짜를 선택해 주세요.": "请选择今天及之后的日期。",
     "요금은 상담 후 확정되는 정찰제입니다. 예약금 없이 기사님께 현장에서 카드 또는 현금으로 결제합니다.": "费用为咨询后确定的固定价格。无需订金，现场向司机刷卡或现金支付。",
+    "이메일 앱이 열리지 않으면 예약 내용을 복사해 {email}로 보내주세요.": "如果邮箱应用没有打开，请复制预约内容并发送至 {email}。",
     "이용 날짜를 선택해 주세요.": "请选择使用日期。",
     "이용 시간을 선택해 주세요.": "请选择使用时间。",
     "자동 복사가 되지 않았습니다. ID {id}를 길게 눌러 복사해 주세요.": "自动复制失败。请长按 ID {id} 复制。",
@@ -3833,16 +3837,7 @@ var I18N_TITLES = {
       if(hint) hint.textContent = msg;
     });
   }
-  function messengerDirectUrl(which){
-    if(which === 'line' && LINE_ID){
-      var id = String(LINE_ID).charAt(0) === '@' ? LINE_ID : '@' + LINE_ID;
-      return 'https://line.me/R/ti/p/' + encodeURIComponent(id);
-    }
-    return null;
-  }
   function copyMessengerPhone(which, btn){
-    var direct = messengerDirectUrl(which);
-    if(direct){ window.open(direct, '_blank', 'noopener'); return; }
     var app = which === 'wechat' ? 'WeChat' : 'LINE';
     var span = btn ? btn.querySelector('span') : null;
     var defaultLabel = span ? span.textContent : L('전화번호 복사');
@@ -4428,6 +4423,11 @@ var I18N_TITLES = {
   });
 
   /* ---------- Sheet copy buttons ---------- */
+  $('#confirm-email').addEventListener('click', function(){
+    /* 웹에서는 메일 앱이 바로 열린다. 미니앱 등 mailto를 열지 못하는 화면에서도 안내가 보이도록 토스트를 띄운다. */
+    toast(LF('이메일 앱이 열리지 않으면 예약 내용을 복사해 {email}로 보내주세요.', { email: EMAIL }));
+  });
+
   $('#confirm-copy').addEventListener('click', function(){
     var text = $('#confirm-text').textContent;
     var btn = this;
