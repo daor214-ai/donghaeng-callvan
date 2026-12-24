@@ -741,6 +741,12 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
 
 .sheet-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
 .sheet-row .btn{padding:0 8px;font-size:13.5px;}
+@media (max-width:360px){
+  .step-nav{gap:8px;}
+  .step-nav .btn{padding:8px 12px;font-size:14px;height:auto;min-height:52px;line-height:1.25;white-space:normal;}
+  .step-nav #btn-prev{min-width:0;}
+  .sheet-row{grid-template-columns:1fr;}
+}
 .sheet-guide{font-size:12.5px;color:var(--navy);background:var(--fill);border-radius:10px;padding:10px 12px;line-height:1.55;margin:0;}
 .footer-col .btn{margin:4px 4px 0 0;}
 
