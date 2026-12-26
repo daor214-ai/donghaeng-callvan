@@ -827,6 +827,22 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
   *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;}
   html{scroll-behavior:auto;}
 }
+
+/* ---------- Guides (SEO 가이드 섹션) ---------- */
+.guide-grid{display:grid;gap:12px;}
+@media (min-width:640px){.guide-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media (min-width:980px){.guide-grid{grid-template-columns:repeat(3,minmax(0,1fr));}}
+.guide-card{display:flex;flex-direction:column;background:var(--card);border-radius:16px;overflow:hidden;text-decoration:none;min-width:0;-webkit-tap-highlight-color:transparent;}
+.guide-card:active{opacity:.86;}
+.guide-thumb{display:block;background:#0B1220;}
+.guide-thumb img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#0B1220;}
+.guide-body{padding:14px 15px 8px;display:flex;flex-direction:column;gap:6px;flex:1;}
+.guide-tag{align-self:flex-start;font-size:11.5px;font-weight:800;color:var(--blue-dark);background:var(--blue-soft);border-radius:999px;padding:3px 9px;}
+.guide-body h3{font-size:15.5px;font-weight:800;line-height:1.45;letter-spacing:-.02em;color:var(--navy);}
+.guide-desc{font-size:13px;line-height:1.62;color:var(--muted);}
+.guide-more{margin-top:auto;padding-top:4px;display:inline-flex;align-items:center;gap:4px;min-height:44px;color:var(--blue);font-size:13.5px;font-weight:800;}
+.guide-more .ic{width:16px;height:16px;}
+.guide-all{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px;}
 </style>
 </head>
 <body data-view="home">
@@ -923,6 +939,9 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
           </a>
           <a class="btn btn-ghost-white" href="tel:01023156496">
             <svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>전화 상담 010-2315-6496
+          </a>
+          <a class="btn btn-ghost-white" href="https://daor214-ai.github.io/donghaeng-callvan/guides/">
+            <svg class="ic" aria-hidden="true"><use href="#i-info"/></svg>이용 가이드
           </a>
         </div>
         <p class="hero-pay">
@@ -1441,6 +1460,48 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
     </div>
   </section>
 
+  <!-- Guides -->
+  <section class="block" id="guides" aria-labelledby="h-guides">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="h-guides">이용 가이드</h2>
+        <p>요금·새벽 이동·차량 적재까지, 예약 전에 확인하면 좋은 내용을 정리했습니다.</p>
+      </div>
+      <div class="guide-grid">
+        <a class="guide-card" href="https://daor214-ai.github.io/donghaeng-callvan/guides/incheon-airport-callvan-fares.html">
+          <span class="guide-thumb"><img src="staria.jpg" alt="" width="1200" height="675" loading="lazy" decoding="async"></span>
+          <span class="guide-body">
+            <span class="guide-tag">요금·예약</span>
+            <h3>인천·김포공항 동행콜밴 정찰제 요금표 &amp; 예약 방법 총정리 (예약금 0원)</h3>
+            <span class="guide-desc">서울·경기 주요 지역 예시 예상 요금표와 USD·JPY 참고 환산, 4단계 예약 절차를 한눈에.</span>
+            <span class="guide-more">가이드 보기<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></span>
+          </span>
+        </a>
+        <a class="guide-card" href="https://daor214-ai.github.io/donghaeng-callvan/guides/early-morning-airport-transfer.html">
+          <span class="guide-thumb"><img src="carnival.jpg" alt="" width="1200" height="675" loading="lazy" decoding="async"></span>
+          <span class="guide-body">
+            <span class="guide-tag">새벽·심야</span>
+            <h3>새벽·심야 인천공항 이동, 일반 택시 대신 콜밴 부르는 기준 (캐리어·인원별 비교)</h3>
+            <span class="guide-desc">인원·캐리어별 차량 선택 기준과 준비 정보 7가지, 새벽·심야 예약 팁.</span>
+            <span class="guide-more">가이드 보기<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></span>
+          </span>
+        </a>
+        <a class="guide-card" href="https://daor214-ai.github.io/donghaeng-callvan/guides/vehicle-capacity-guide.html">
+          <span class="guide-thumb"><img src="solati.jpg" alt="" width="1200" height="675" loading="lazy" decoding="async"></span>
+          <span class="guide-body">
+            <span class="guide-tag">차량·적재</span>
+            <h3>스타리아·카니발 7인 vs 쏠라티 15인승, 캐리어·골프백 얼마나 들어갈까?</h3>
+            <span class="guide-desc">실차 3종 비교표와 적재량, 상황별 추천 차량 안내.</span>
+            <span class="guide-more">가이드 보기<svg class="ic" aria-hidden="true"><use href="#i-arrow-right"/></svg></span>
+          </span>
+        </a>
+      </div>
+      <div class="guide-all">
+        <a class="btn btn-soft btn-sm" href="https://daor214-ai.github.io/donghaeng-callvan/guides/">가이드 전체 보기</a>
+      </div>
+    </div>
+  </section>
+
 </section>
 
 <!-- ================= BOOKING VIEW ================= -->
@@ -1761,6 +1822,7 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
       <h4>바로가기</h4>
       <button type="button" data-goto="home">홈</button>
       <button type="button" data-goto="booking">온라인 예약</button>
+      <a href="https://daor214-ai.github.io/donghaeng-callvan/guides/">이용 가이드</a>
       <a href="https://open.kakao.com/o/sC4eHgCi" target="_blank" rel="noopener noreferrer">카카오톡 오픈채팅</a>
     </div>
     <div class="footer-col">
@@ -1973,6 +2035,19 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
   /* ---------- i18n ---------- */
   var I18N = {
   "en": {
+    "이용 가이드": "Guides",
+    "요금·새벽 이동·차량 적재까지, 예약 전에 확인하면 좋은 내용을 정리했습니다.": "Everything worth checking before you book — fares, dawn transfers and vehicle capacity.",
+    "요금·예약": "Fares & Booking",
+    "새벽·심야": "Dawn & Night",
+    "차량·적재": "Vehicles & Luggage",
+    "인천·김포공항 동행콜밴 정찰제 요금표 & 예약 방법 총정리 (예약금 0원)": "Incheon & Gimpo Airport fixed fare table & booking guide (no deposit)",
+    "서울·경기 주요 지역 예시 예상 요금표와 USD·JPY 참고 환산, 4단계 예약 절차를 한눈에.": "Sample fares for major Seoul & Gyeonggi areas with USD·JPY reference conversions and the 4-step booking process.",
+    "새벽·심야 인천공항 이동, 일반 택시 대신 콜밴 부르는 기준 (캐리어·인원별 비교)": "Dawn & late-night Incheon Airport transfers: when to book a call van instead of a taxi (by passengers & suitcases)",
+    "인원·캐리어별 차량 선택 기준과 준비 정보 7가지, 새벽·심야 예약 팁.": "How to choose a vehicle by passengers and suitcases, 7 things to prepare, and dawn/night booking tips.",
+    "스타리아·카니발 7인 vs 쏠라티 15인승, 캐리어·골프백 얼마나 들어갈까?": "Staria & Carnival (7 seats) vs Solati (15 seats): how many suitcases and golf bags fit?",
+    "실차 3종 비교표와 적재량, 상황별 추천 차량 안내.": "Comparison of the three real vehicles, luggage capacity and which van suits each trip.",
+    "가이드 보기": "Read guide",
+    "가이드 전체 보기": "View all guides",
     "& 전국 맞춤 이동": "& Nationwide Custom Trips",
     "(선택)": "(optional)",
     "15~16명": "15–16 passengers",
@@ -2322,6 +2397,19 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
     "이메일 접수에 실패했습니다. 카카오톡·WhatsApp으로 보내 주세요.": "Email submission failed. Please send it via KakaoTalk or WhatsApp."
   },
   "ja": {
+    "이용 가이드": "利用ガイド",
+    "요금·새벽 이동·차량 적재까지, 예약 전에 확인하면 좋은 내용을 정리했습니다.": "料金・早朝移動・車両の積載まで、予約前に確認しておきたい内容をまとめました。",
+    "요금·예약": "料金・予約",
+    "새벽·심야": "早朝・深夜",
+    "차량·적재": "車両・積載",
+    "인천·김포공항 동행콜밴 정찰제 요금표 & 예약 방법 총정리 (예약금 0원)": "仁川・金浦空港 同行コールバン 定額料金表＆予約方法まとめ（予約金0ウォン）",
+    "서울·경기 주요 지역 예시 예상 요금표와 USD·JPY 참고 환산, 4단계 예약 절차를 한눈에.": "ソウル・京畿の主要地域の目安料金とUSD・JPY参考換算、4ステップの予約手順をひと目で。",
+    "새벽·심야 인천공항 이동, 일반 택시 대신 콜밴 부르는 기준 (캐리어·인원별 비교)": "早朝・深夜の仁川空港移動、一般タクシーの代わりにコールバンを呼ぶ基準（スーツケース・人数別比較）",
+    "인원·캐리어별 차량 선택 기준과 준비 정보 7가지, 새벽·심야 예약 팁.": "人数・スーツケース別の車両選びと準備情報7つ、早朝・深夜予約のコツ。",
+    "스타리아·카니발 7인 vs 쏠라티 15인승, 캐리어·골프백 얼마나 들어갈까?": "スターリア・カーニバル7名 vs ソラティ15名乗り、スーツケース・ゴルフバッグはどれだけ入る？",
+    "실차 3종 비교표와 적재량, 상황별 추천 차량 안내.": "実車3種の比較表と積載量、状況別のおすすめ車両。",
+    "가이드 보기": "ガイドを読む",
+    "가이드 전체 보기": "ガイドをすべて見る",
     "& 전국 맞춤 이동": "＆全国カスタム送迎",
     "(선택)": "（任意）",
     "15~16명": "15〜16名",
@@ -2671,6 +2759,19 @@ html[lang="ja"] body, html[lang="zh-CN"] body{word-break:normal;}
     "이메일 접수에 실패했습니다. 카카오톡·WhatsApp으로 보내 주세요.": "メールでの受付に失敗しました。カカオトーク・WhatsApp からお送りください。"
   },
   "zh": {
+    "이용 가이드": "使用指南",
+    "요금·새벽 이동·차량 적재까지, 예약 전에 확인하면 좋은 내용을 정리했습니다.": "从价格、凌晨出行到车型装载，整理了预约前值得确认的内容。",
+    "요금·예약": "价格·预约",
+    "새벽·심야": "凌晨·深夜",
+    "차량·적재": "车型·装载",
+    "인천·김포공항 동행콜밴 정찰제 요금표 & 예약 방법 총정리 (예약금 0원)": "仁川·金浦机场 同行包车 固定价目表与预约方法总整理（无订金）",
+    "서울·경기 주요 지역 예시 예상 요금표와 USD·JPY 참고 환산, 4단계 예약 절차를 한눈에.": "首尔·京畿主要地区参考价格表、USD·JPY参考换算及4步预约流程一览。",
+    "새벽·심야 인천공항 이동, 일반 택시 대신 콜밴 부르는 기준 (캐리어·인원별 비교)": "凌晨·深夜仁川机场出行，不叫普通出租车而选包车的标准（按行李·人数比较）",
+    "인원·캐리어별 차량 선택 기준과 준비 정보 7가지, 새벽·심야 예약 팁.": "按人数·行李箱的车型选择标准、7项准备信息及凌晨·深夜预约技巧。",
+    "스타리아·카니발 7인 vs 쏠라티 15인승, 캐리어·골프백 얼마나 들어갈까?": "斯塔利亚·嘉年华7座 vs 索拉蒂15座，行李箱·高尔夫球包能装多少？",
+    "실차 3종 비교표와 적재량, 상황별 추천 차량 안내.": "三款实车对比表与装载量，按情况推荐车型。",
+    "가이드 보기": "查看指南",
+    "가이드 전체 보기": "查看全部指南",
     "& 전국 맞춤 이동": "& 全国定制行程",
     "(선택)": "（可选）",
     "15~16명": "15~16人",
@@ -4753,6 +4854,13 @@ var I18N_TITLES = {
     }
   });
 
+  function getQueryParam(name){
+    try{
+      var m = String(location.search || '').match(new RegExp('[?&]' + name + '=([^&#]*)'));
+      return m ? decodeURIComponent(m[1].replace(/\+/g, ' ')).toLowerCase() : '';
+    }catch(e){ return ''; }
+  }
+
   /* ---------- Init ---------- */
   (function init(){
     try{
@@ -4767,7 +4875,11 @@ var I18N_TITLES = {
     initFareTable();
     document.body.setAttribute('data-view', 'home');
     collectI18n();
-    applyLanguage(detectLang());
+    var qLang = getQueryParam('lang');
+    applyLanguage((qLang && hasLang(qLang)) ? qLang : detectLang());
+    if(getQueryParam('view') === 'booking' || (function(){ try{ return location.hash === '#booking'; }catch(e){ return false; } })()){
+      switchView('booking');
+    }
   })();
 
 })();
